@@ -16,7 +16,7 @@ Every chart can be filtered by season.
 
 ## Pipeline
 
-Files with a dashed red border hold actual dialogue. Those stay on my computer and are **not in this repo** (see [Data and copyright](#data-and-copyright)). Everything else is here.
+Blue boxes are scripts, sand-colored boxes are data files, and yellow is the finished dashboard. Files with a dashed red border hold actual dialogue. Those stay on my computer and are **not in this repo** (see [Data and copyright](#data-and-copyright)). Everything else is here.
 
 ```mermaid
 flowchart TD
@@ -39,15 +39,15 @@ flowchart TD
     S4 --> L & W & M & DW
     L & W & M & DW --> DASH
 
-    classDef script fill:#EAF5FF,stroke:#1E4E9A,color:#0F2A4A
-    classDef data fill:#FFFFFF,stroke:#4DA8F0,color:#0F2A4A
+    classDef script fill:#D6EEF8,stroke:#1B6A8F,color:#0B3B52
+    classDef data fill:#FBF1DC,stroke:#C9A86A,color:#4A3A1C
     classDef excluded fill:#FFF4F2,stroke:#D9534F,stroke-width:2px,stroke-dasharray:6 4,color:#7A1F1A
-    classDef output fill:#FFF6E5,stroke:#F5A623,color:#0F2A4A
+    classDef output fill:#FFF16B,stroke:#C9A400,stroke-width:2px,color:#3D3300
     class S1,S2,S3,S4 script
     class EP,L,W,M,DW data
     class RAW,CLEAN excluded
     class DASH output
-    style TD_FOLDER fill:#F7FAFD,stroke:#B8CCE0,color:#2C4A6B
+    style TD_FOLDER fill:#EEF7FB,stroke:#8CC3DA,color:#0B3B52
 ```
 
 `run_pipeline.sh` runs all four scripts in order.

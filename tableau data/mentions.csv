@@ -1,0 +1,932 @@
+season,episode_number,episode_in_season,episode,speaker,speaker_type,mentioned_character,mention_count
+1,1,1,Help Wanted,French Narrator,Framing,SpongeBob,2
+1,1,1,Help Wanted,Mr. Krabs,Main,SpongeBob,2
+1,1,1,Help Wanted,Mr. Krabs,Main,Squidward,5
+1,1,1,Help Wanted,Patrick,Main,SpongeBob,1
+1,1,1,Help Wanted,SpongeBob,Main,Gary,2
+1,1,1,Help Wanted,SpongeBob,Main,Mr. Krabs,1
+1,1,1,Help Wanted,SpongeBob,Main,Patrick,1
+1,1,1,Help Wanted,SpongeBob,Main,Squidward,1
+1,1,1,Help Wanted,Squidward,Main,Mr. Krabs,9
+1,1,1,Help Wanted,Squidward,Main,Patrick,1
+1,1,1,Help Wanted,Squidward,Main,SpongeBob,1
+1,2,2,Tea at the Treedome,Patrick,Main,Sandy,1
+1,2,2,Tea at the Treedome,Patrick,Main,SpongeBob,3
+1,2,2,Tea at the Treedome,Sandy,Main,SpongeBob,4
+1,2,2,Tea at the Treedome,SpongeBob,Main,Patrick,6
+1,2,2,Tea at the Treedome,SpongeBob,Main,Sandy,3
+1,2,2,Tea at the Treedome,Squirrel,Minor,Sandy,1
+1,3,3,Bubblestand,Patrick,Main,Squidward,22
+1,3,3,Bubblestand,SpongeBob,Main,Patrick,2
+1,3,3,Bubblestand,SpongeBob,Main,Squidward,27
+1,3,3,Bubblestand,Squidward,Main,Patrick,2
+1,3,3,Bubblestand,Squidward,Main,SpongeBob,3
+1,4,4,Ripped Pants,Larry,Recurring,Sandy,1
+1,4,4,Ripped Pants,Larry,Recurring,SpongeBob,1
+1,4,4,Ripped Pants,Lobster,Minor,Sandy,1
+1,4,4,Ripped Pants,Lobster,Minor,SpongeBob,1
+1,4,4,Ripped Pants,Sandy,Main,Larry,2
+1,4,4,Ripped Pants,Sandy,Main,SpongeBob,6
+1,4,4,Ripped Pants,SpongeBob,Main,Larry,1
+1,4,4,Ripped Pants,SpongeBob,Main,Sandy,8
+1,4,4,Ripped Pants,Surfing Announcer,Minor,Larry,1
+1,4,4,Ripped Pants,Surfing Announcer,Minor,Sandy,1
+1,4,4,Ripped Pants,Surfing Announcer,Minor,SpongeBob,1
+1,5,5,Jellyfishing,Patrick,Main,Squidward,3
+1,5,5,Jellyfishing,SpongeBob,Main,Patrick,4
+1,5,5,Jellyfishing,SpongeBob,Main,Squidward,12
+1,5,5,Jellyfishing,Squidward,Main,SpongeBob,1
+1,6,6,Plankton!,Computer,Minor,Plankton,1
+1,6,6,Plankton!,Mr. Krabs,Main,Plankton,1
+1,6,6,Plankton!,Plankton,Main,Mr. Krabs,2
+1,6,6,Plankton!,Plankton,Main,SpongeBob,4
+1,6,6,Plankton!,SpongeBob,Main,Gary,3
+1,6,6,Plankton!,SpongeBob,Main,Mr. Krabs,4
+1,6,6,Plankton!,SpongeBob,Main,Plankton,4
+1,6,6,Plankton!,SpongeBob,Main,Squidward,4
+1,6,6,Plankton!,Squidward,Main,SpongeBob,8
+1,7,7,Naughty Nautical Neighbors,Patrick,Main,SpongeBob,1
+1,7,7,Naughty Nautical Neighbors,Patrick,Main,Squidward,14
+1,7,7,Naughty Nautical Neighbors,Patrick Bubble,Minor,SpongeBob,2
+1,7,7,Naughty Nautical Neighbors,SpongeBob,Main,Gary,2
+1,7,7,Naughty Nautical Neighbors,SpongeBob,Main,Patrick,4
+1,7,7,Naughty Nautical Neighbors,SpongeBob,Main,Squidward,15
+1,7,7,Naughty Nautical Neighbors,SpongeBob Bubble,Minor,Patrick,1
+1,7,7,Naughty Nautical Neighbors,Squidward,Main,Patrick,4
+1,7,7,Naughty Nautical Neighbors,Squidward,Main,SpongeBob,2
+1,7,7,Naughty Nautical Neighbors,Squidward Bubble,Minor,Patrick,2
+1,7,7,Naughty Nautical Neighbors,Squidward Bubble,Minor,SpongeBob,1
+1,8,8,Boating School,Gary,Main,Squidward,2
+1,8,8,Boating School,Mrs. Puff,Main,SpongeBob,12
+1,8,8,Boating School,Patrick,Main,Mrs. Puff,1
+1,8,8,Boating School,Patrick,Main,SpongeBob,2
+1,8,8,Boating School,SpongeBob,Main,Gary,4
+1,8,8,Boating School,SpongeBob,Main,Mrs. Puff,9
+1,8,8,Boating School,SpongeBob,Main,Patrick,7
+1,8,8,Boating School,SpongeBob,Main,Squidward,1
+1,9,9,Pizza Delivery,Mr. Krabs,Main,Squidward,1
+1,9,9,Pizza Delivery,SpongeBob,Main,Squidward,5
+1,9,9,Pizza Delivery,Squidward,Main,Mr. Krabs,2
+1,9,9,Pizza Delivery,Squidward,Main,SpongeBob,15
+1,10,10,Home Sweet Pineapple,Mr. SquarePants,Recurring,SpongeBob,1
+1,10,10,Home Sweet Pineapple,Mrs. SquarePants,Recurring,SpongeBob,1
+1,10,10,Home Sweet Pineapple,Patrick,Main,Gary,1
+1,10,10,Home Sweet Pineapple,Patrick,Main,SpongeBob,3
+1,10,10,Home Sweet Pineapple,Patrick,Main,Squidward,2
+1,10,10,Home Sweet Pineapple,SpongeBob,Main,Gary,2
+1,10,10,Home Sweet Pineapple,SpongeBob,Main,Patrick,2
+1,10,10,Home Sweet Pineapple,SpongeBob,Main,Squidward,13
+1,10,10,Home Sweet Pineapple,Squidward,Main,SpongeBob,10
+1,11,11,Mermaid Man and Barnacle Boy,Barnacle Boy,Recurring,Mermaid Man,3
+1,11,11,Mermaid Man and Barnacle Boy,Mermaid Man,Recurring,Barnacle Boy,3
+1,11,11,Mermaid Man and Barnacle Boy,Patrick,Main,Barnacle Boy,3
+1,11,11,Mermaid Man and Barnacle Boy,Patrick,Main,Mermaid Man,7
+1,11,11,Mermaid Man and Barnacle Boy,SpongeBob,Main,Barnacle Boy,10
+1,11,11,Mermaid Man and Barnacle Boy,SpongeBob,Main,Mermaid Man,11
+1,11,11,Mermaid Man and Barnacle Boy,SpongeBob,Main,Patrick,3
+1,11,11,Mermaid Man and Barnacle Boy,Squidward,Main,Barnacle Boy,1
+1,11,11,Mermaid Man and Barnacle Boy,Squidward,Main,SpongeBob,3
+1,11,11,Mermaid Man and Barnacle Boy,TV Announcer,Minor,Barnacle Boy,2
+1,11,11,Mermaid Man and Barnacle Boy,TV Announcer,Minor,Mermaid Man,4
+1,12,12,Pickles,Bubble Bass,Recurring,SpongeBob,1
+1,12,12,Pickles,Citizen,Minor,SpongeBob,1
+1,12,12,Pickles,Mr. Krabs,Main,SpongeBob,4
+1,12,12,Pickles,Mr. Krabs,Main,Squidward,1
+1,12,12,Pickles,SpongeBob,Main,Gary,3
+1,12,12,Pickles,SpongeBob,Main,Mr. Krabs,11
+1,12,12,Pickles,SpongeBob,Main,Squidward,2
+1,13,13,Hall Monitor,Jimmy,Minor,Mrs. Puff,1
+1,13,13,Hall Monitor,Mrs. Puff,Main,SpongeBob,6
+1,13,13,Hall Monitor,Narrator,Framing,Mrs. Puff,1
+1,13,13,Hall Monitor,Patrick,Main,SpongeBob,9
+1,13,13,Hall Monitor,Phil,Minor,Mrs. Puff,1
+1,13,13,Hall Monitor,SpongeBob,Main,Mrs. Puff,5
+1,13,13,Hall Monitor,SpongeBob,Main,Patrick,10
+1,14,14,Jellyfish Jam,Narrator,Framing,SpongeBob,4
+1,14,14,Jellyfish Jam,SpongeBob,Main,Gary,5
+1,14,14,Jellyfish Jam,SpongeBob,Main,Squidward,6
+1,14,14,Jellyfish Jam,Squidward,Main,SpongeBob,3
+1,15,15,Sandy's Rocket,Everyone,Group,SpongeBob,1
+1,15,15,Sandy's Rocket,Mrs. Puff,Main,SpongeBob,1
+1,15,15,Sandy's Rocket,Patrick,Main,Gary,3
+1,15,15,Sandy's Rocket,Patrick,Main,Sandy,2
+1,15,15,Sandy's Rocket,Patrick,Main,SpongeBob,8
+1,15,15,Sandy's Rocket,Sandy,Main,SpongeBob,9
+1,15,15,Sandy's Rocket,SpongeBob,Main,Patrick,17
+1,15,15,Sandy's Rocket,SpongeBob,Main,Sandy,12
+1,15,15,Sandy's Rocket,SpongeBob,Main,Squidward,1
+1,15,15,Sandy's Rocket,Squidward,Main,Patrick,1
+1,15,15,Sandy's Rocket,Squidward,Main,SpongeBob,1
+1,16,16,Squeaky Boots,Mr. Krabs,Main,Pearl,4
+1,16,16,Squeaky Boots,Mr. Krabs,Main,SpongeBob,1
+1,16,16,Squeaky Boots,Mr. Krabs,Main,Squidward,2
+1,16,16,Squeaky Boots,SpongeBob,Main,Gary,2
+1,16,16,Squeaky Boots,SpongeBob,Main,Mr. Krabs,11
+1,16,16,Squeaky Boots,SpongeBob,Main,Squidward,1
+1,16,16,Squeaky Boots,Squidward,Main,Mr. Krabs,1
+1,17,17,Nature Pants,All,Group,SpongeBob,1
+1,17,17,Nature Pants,Mr. Krabs,Main,SpongeBob,7
+1,17,17,Nature Pants,Patrick,Main,Sandy,2
+1,17,17,Nature Pants,Patrick,Main,SpongeBob,5
+1,17,17,Nature Pants,Patrick,Main,Squidward,1
+1,17,17,Nature Pants,Sandy,Main,Patrick,2
+1,17,17,Nature Pants,Sandy,Main,SpongeBob,2
+1,17,17,Nature Pants,SpongeBob,Main,Mr. Krabs,2
+1,17,17,Nature Pants,SpongeBob,Main,Patrick,5
+1,17,17,Nature Pants,SpongeBob,Main,Sandy,3
+1,17,17,Nature Pants,SpongeBob,Main,Squidward,1
+1,17,17,Nature Pants,Squidward,Main,SpongeBob,1
+1,18,18,Opposite Day,Patrick,Main,SpongeBob,1
+1,18,18,Opposite Day,Patrick,Main,Squidward,19
+1,18,18,Opposite Day,Realtor Lady,Minor,Squidward,9
+1,18,18,Opposite Day,SpongeBob,Main,Gary,3
+1,18,18,Opposite Day,SpongeBob,Main,Patrick,5
+1,18,18,Opposite Day,SpongeBob,Main,Squidward,26
+1,18,18,Opposite Day,Squidward,Main,SpongeBob,6
+1,19,19,Culture Shock,Mr. Krabs,Main,SpongeBob,1
+1,19,19,Culture Shock,Mr. Krabs,Main,Squidward,4
+1,19,19,Culture Shock,SpongeBob,Main,Squidward,7
+1,19,19,Culture Shock,Squidward,Main,Gary,1
+1,19,19,Culture Shock,Squidward,Main,Mr. Krabs,2
+1,19,19,Culture Shock,Squidward,Main,Pearl,2
+1,19,19,Culture Shock,Squidward,Main,SpongeBob,1
+1,20,20,F.U.N.,Karen,Main,Plankton,1
+1,20,20,F.U.N.,Mr. Krabs,Main,Plankton,2
+1,20,20,F.U.N.,Mr. Krabs,Main,SpongeBob,1
+1,20,20,F.U.N.,Mr. Krabs,Main,Squidward,1
+1,20,20,F.U.N.,Narrator,Framing,Mr. Krabs,1
+1,20,20,F.U.N.,Narrator,Framing,Plankton,1
+1,20,20,F.U.N.,Narrator,Framing,SpongeBob,1
+1,20,20,F.U.N.,Plankton,Main,SpongeBob,1
+1,20,20,F.U.N.,SpongeBob,Main,Mr. Krabs,6
+1,20,20,F.U.N.,SpongeBob,Main,Plankton,7
+1,20,20,F.U.N.,Squidward,Main,Plankton,1
+1,21,21,MuscleBob BuffPants,Announcer,Minor,Larry,1
+1,21,21,MuscleBob BuffPants,Announcer,Minor,Sandy,1
+1,21,21,MuscleBob BuffPants,Announcer,Minor,SpongeBob,1
+1,21,21,MuscleBob BuffPants,Crowd,Group,SpongeBob,3
+1,21,21,MuscleBob BuffPants,Crowd Attendee,Minor,Sandy,3
+1,21,21,MuscleBob BuffPants,Larry,Recurring,SpongeBob,1
+1,21,21,MuscleBob BuffPants,Sandy,Main,SpongeBob,11
+1,21,21,MuscleBob BuffPants,SpongeBob,Main,Mr. Krabs,1
+1,21,21,MuscleBob BuffPants,SpongeBob,Main,Sandy,8
+1,21,21,MuscleBob BuffPants,SpongeBob,Main,Squidward,1
+1,21,21,MuscleBob BuffPants,Squidward,Main,SpongeBob,1
+1,22,22,Squidward the Unfriendly Ghost,Mr. Krabs,Main,Squidward,1
+1,22,22,Squidward the Unfriendly Ghost,Patrick,Main,SpongeBob,1
+1,22,22,Squidward the Unfriendly Ghost,Patrick,Main,Squidward,3
+1,22,22,Squidward the Unfriendly Ghost,SpongeBob,Main,Flying Dutchman,1
+1,22,22,Squidward the Unfriendly Ghost,SpongeBob,Main,Patrick,13
+1,22,22,Squidward the Unfriendly Ghost,SpongeBob,Main,Squidward,7
+1,22,22,Squidward the Unfriendly Ghost,Squidward,Main,Patrick,1
+1,22,22,Squidward the Unfriendly Ghost,Squidward,Main,SpongeBob,4
+1,23,23,The Chaperone,Friend,Minor,Pearl,4
+1,23,23,The Chaperone,Mr. Krabs,Main,Pearl,3
+1,23,23,The Chaperone,Mr. Krabs,Main,SpongeBob,1
+1,23,23,The Chaperone,Mr. Krabs,Main,Squidward,1
+1,23,23,The Chaperone,Pearl,Main,SpongeBob,10
+1,23,23,The Chaperone,SpongeBob,Main,Gary,4
+1,23,23,The Chaperone,SpongeBob,Main,Mr. Krabs,3
+1,23,23,The Chaperone,SpongeBob,Main,Patrick,1
+1,23,23,The Chaperone,SpongeBob,Main,Pearl,6
+1,24,24,Employee of the Month,Mr. Krabs,Main,SpongeBob,2
+1,24,24,Employee of the Month,Mr. Krabs,Main,Squidward,1
+1,24,24,Employee of the Month,SpongeBob,Main,Mr. Krabs,6
+1,24,24,Employee of the Month,SpongeBob,Main,Squidward,16
+1,24,24,Employee of the Month,Squidward,Main,Mr. Krabs,4
+1,24,24,Employee of the Month,Squidward,Main,SpongeBob,11
+1,25,25,Scaredy Pants,Kid #3,Minor,Flying Dutchman,1
+1,25,25,Scaredy Pants,Kid #3,Minor,SpongeBob,1
+1,25,25,Scaredy Pants,Mother,Minor,SpongeBob,1
+1,25,25,Scaredy Pants,Mr. Krabs,Main,Flying Dutchman,3
+1,25,25,Scaredy Pants,Mr. Krabs,Main,SpongeBob,1
+1,25,25,Scaredy Pants,Patrick,Main,Flying Dutchman,3
+1,25,25,Scaredy Pants,Patrick,Main,SpongeBob,6
+1,25,25,Scaredy Pants,Sandy,Main,Flying Dutchman,1
+1,25,25,Scaredy Pants,Sandy,Main,SpongeBob,2
+1,25,25,Scaredy Pants,Sandy,Main,Squidward,1
+1,25,25,Scaredy Pants,SpongeBob,Main,Flying Dutchman,4
+1,25,25,Scaredy Pants,SpongeBob,Main,Gary,2
+1,25,25,Scaredy Pants,SpongeBob,Main,Mr. Krabs,2
+1,25,25,Scaredy Pants,SpongeBob,Main,Patrick,6
+1,25,25,Scaredy Pants,SpongeBob,Main,Squidward,1
+1,25,25,Scaredy Pants,Squidward,Main,SpongeBob,1
+1,26,26,I Was a Teenage Gary,Patrick,Main,SpongeBob,2
+1,26,26,I Was a Teenage Gary,Patrick,Main,Squidward,1
+1,26,26,I Was a Teenage Gary,SpongeBob,Main,Gary,30
+1,26,26,I Was a Teenage Gary,SpongeBob,Main,Patrick,2
+1,26,26,I Was a Teenage Gary,SpongeBob,Main,Squidward,14
+1,26,26,I Was a Teenage Gary,Squidward,Main,Gary,3
+1,26,26,I Was a Teenage Gary,Squidward,Main,Patrick,1
+1,26,26,I Was a Teenage Gary,Squidward,Main,SpongeBob,7
+1,27,27,SB-129,Narrator,Framing,Squidward,1
+1,27,27,SB-129,Patrick,Main,Squidward,8
+1,27,27,SB-129,SpongeBob,Main,Patrick,1
+1,27,27,SB-129,SpongeBob,Main,Squidward,9
+1,27,27,SB-129,SpongeTron,Minor,SpongeBob,1
+1,27,27,SB-129,SpongeTron,Minor,Squidward,1
+1,27,27,SB-129,Squidward,Main,Patrick,1
+1,27,27,SB-129,Squidward,Main,SpongeBob,7
+1,28,28,Karate Choppers,Mr. Krabs,Main,SpongeBob,2
+1,28,28,Karate Choppers,Mr. Krabs,Main,Squidward,1
+1,28,28,Karate Choppers,Sandy,Main,Mr. Krabs,1
+1,28,28,Karate Choppers,Sandy,Main,SpongeBob,8
+1,28,28,Karate Choppers,SpongeBob,Main,Mr. Krabs,7
+1,28,28,Karate Choppers,SpongeBob,Main,Sandy,11
+1,28,28,Karate Choppers,SpongeBob,Main,Squidward,1
+1,28,28,Karate Choppers,Squidward,Main,SpongeBob,5
+1,29,29,Sleepy Time,Gary,Main,SpongeBob,1
+1,29,29,Sleepy Time,Mr. Krabs,Main,SpongeBob,5
+1,29,29,Sleepy Time,Mrs. Puff,Main,SpongeBob,1
+1,29,29,Sleepy Time,Patrick,Main,SpongeBob,3
+1,29,29,Sleepy Time,Patrick,Main,Squidward,2
+1,29,29,Sleepy Time,Pearl,Main,SpongeBob,1
+1,29,29,Sleepy Time,Sandy,Main,SpongeBob,5
+1,29,29,Sleepy Time,SpongeBob,Main,Gary,14
+1,29,29,Sleepy Time,SpongeBob,Main,Mr. Krabs,9
+1,29,29,Sleepy Time,SpongeBob,Main,Mrs. Puff,1
+1,29,29,Sleepy Time,SpongeBob,Main,Patrick,3
+1,29,29,Sleepy Time,SpongeBob,Main,Pearl,1
+1,29,29,Sleepy Time,SpongeBob,Main,Plankton,2
+1,29,29,Sleepy Time,SpongeBob,Main,Sandy,2
+1,29,29,Sleepy Time,SpongeBob,Main,Squidward,3
+1,29,29,Sleepy Time,Squidward,Main,SpongeBob,7
+1,30,30,Suds,Dr. Gill Gilliam,Minor,Patrick,1
+1,30,30,Suds,Dr. Gill Gilliam,Minor,SpongeBob,1
+1,30,30,Suds,Mr. Krabs,Main,SpongeBob,5
+1,30,30,Suds,Patrick,Main,Sandy,4
+1,30,30,Suds,Patrick,Main,SpongeBob,8
+1,30,30,Suds,Sandy,Main,Patrick,7
+1,30,30,Suds,Sandy,Main,SpongeBob,5
+1,30,30,Suds,SpongeBob,Main,Gary,5
+1,30,30,Suds,SpongeBob,Main,Mr. Krabs,3
+1,30,30,Suds,SpongeBob,Main,Patrick,9
+1,30,30,Suds,SpongeBob,Main,Sandy,6
+1,31,31,Valentine's Day,Dave,Minor,SpongeBob,1
+1,31,31,Valentine's Day,Fran,Minor,SpongeBob,1
+1,31,31,Valentine's Day,Lady Fish,Minor,SpongeBob,1
+1,31,31,Valentine's Day,Patrick,Main,Sandy,1
+1,31,31,Valentine's Day,Patrick,Main,SpongeBob,11
+1,31,31,Valentine's Day,Sandy,Main,Patrick,2
+1,31,31,Valentine's Day,Sandy,Main,SpongeBob,8
+1,31,31,Valentine's Day,SpongeBob,Main,Patrick,21
+1,31,31,Valentine's Day,SpongeBob,Main,Sandy,9
+1,32,32,The Paper,Patrick,Main,Squidward,1
+1,32,32,The Paper,SpongeBob,Main,Gary,6
+1,32,32,The Paper,SpongeBob,Main,Squidward,22
+1,32,32,The Paper,Squidward,Main,SpongeBob,7
+1,33,33,Arrgh!,Lady Over voice,Minor,Flying Dutchman,1
+1,33,33,Arrgh!,Mr. Krabs,Main,Flying Dutchman,2
+1,33,33,Arrgh!,Mr. Krabs,Main,Patrick,3
+1,33,33,Arrgh!,Mr. Krabs,Main,SpongeBob,1
+1,33,33,Arrgh!,Patrick,Main,Mr. Krabs,5
+1,33,33,Arrgh!,Patrick,Main,SpongeBob,2
+1,33,33,Arrgh!,SpongeBob,Main,Flying Dutchman,1
+1,33,33,Arrgh!,SpongeBob,Main,Mr. Krabs,24
+1,33,33,Arrgh!,SpongeBob,Main,Patrick,7
+1,34,34,Rock Bottom,Patrick,Main,SpongeBob,7
+1,34,34,Rock Bottom,SpongeBob,Main,Gary,1
+1,34,34,Rock Bottom,SpongeBob,Main,Patrick,4
+1,35,35,Texas,Patrick,Main,Sandy,2
+1,35,35,Texas,Patrick,Main,SpongeBob,2
+1,35,35,Texas,Sandy,Main,Mr. Krabs,1
+1,35,35,Texas,Sandy,Main,Patrick,1
+1,35,35,Texas,Sandy,Main,SpongeBob,11
+1,35,35,Texas,SpongeBob,Main,Patrick,10
+1,35,35,Texas,SpongeBob,Main,Sandy,22
+1,36,36,Walking Small,Larry,Recurring,SpongeBob,1
+1,36,36,Walking Small,Plankton,Main,SpongeBob,18
+1,36,36,Walking Small,SpongeBob,Main,Plankton,8
+1,37,37,Fools in April,Mr. Krabs,Main,Squidward,1
+1,37,37,Fools in April,SpongeBob,Main,Gary,2
+1,37,37,Fools in April,SpongeBob,Main,Mr. Krabs,1
+1,37,37,Fools in April,SpongeBob,Main,Squidward,4
+1,37,37,Fools in April,Squidward,Main,Gary,1
+1,37,37,Fools in April,Squidward,Main,Mr. Krabs,4
+1,37,37,Fools in April,Squidward,Main,Patrick,2
+1,37,37,Fools in April,Squidward,Main,Sandy,1
+1,37,37,Fools in April,Squidward,Main,SpongeBob,16
+1,38,38,Neptune's Spatula,King Neptune,Recurring,SpongeBob,3
+1,38,38,Neptune's Spatula,Larry,Recurring,SpongeBob,1
+1,38,38,Neptune's Spatula,Patrick,Main,SpongeBob,6
+1,38,38,Neptune's Spatula,SpongeBob,Main,Mr. Krabs,1
+1,38,38,Neptune's Spatula,SpongeBob,Main,Patrick,5
+1,39,39,Hooky,Girls,Group,SpongeBob,1
+1,39,39,Hooky,Mr. Krabs,Main,Pearl,1
+1,39,39,Hooky,Mr. Krabs,Main,SpongeBob,4
+1,39,39,Hooky,Mr. Krabs,Main,Squidward,2
+1,39,39,Hooky,Patrick,Main,Mr. Krabs,3
+1,39,39,Hooky,Patrick,Main,SpongeBob,5
+1,39,39,Hooky,SpongeBob,Main,Gary,1
+1,39,39,Hooky,SpongeBob,Main,Mr. Krabs,20
+1,39,39,Hooky,SpongeBob,Main,Patrick,12
+1,39,39,Hooky,Squidward,Main,Mr. Krabs,1
+1,39,39,Hooky,Squidward,Main,SpongeBob,3
+1,40,40,Mermaid Man and Barnacle Boy II,All 3,Group,Barnacle Boy,2
+1,40,40,Mermaid Man and Barnacle Boy II,All 3,Group,Mermaid Man,2
+1,40,40,Mermaid Man and Barnacle Boy II,All 3,Group,SpongeBob,1
+1,40,40,Mermaid Man and Barnacle Boy II,Barnacle Boy,Recurring,Mermaid Man,2
+1,40,40,Mermaid Man and Barnacle Boy II,Dirty Bubble,Recurring,Barnacle Boy,1
+1,40,40,Mermaid Man and Barnacle Boy II,Mermaid Man,Recurring,Barnacle Boy,7
+1,40,40,Mermaid Man and Barnacle Boy II,Narrator,Framing,Barnacle Boy,3
+1,40,40,Mermaid Man and Barnacle Boy II,Narrator,Framing,Mermaid Man,3
+1,40,40,Mermaid Man and Barnacle Boy II,Narrator,Framing,SpongeBob,1
+1,40,40,Mermaid Man and Barnacle Boy II,Realistic Fish Head,Minor,Barnacle Boy,1
+1,40,40,Mermaid Man and Barnacle Boy II,Realistic Fish Head,Minor,Mermaid Man,2
+1,40,40,Mermaid Man and Barnacle Boy II,Realistic Fish Head,Minor,SpongeBob,1
+1,40,40,Mermaid Man and Barnacle Boy II,SpongeBob,Main,Barnacle Boy,6
+1,40,40,Mermaid Man and Barnacle Boy II,SpongeBob,Main,Gary,1
+1,40,40,Mermaid Man and Barnacle Boy II,SpongeBob,Main,Mermaid Man,6
+1,40,40,Mermaid Man and Barnacle Boy II,TV Announcer,Minor,Barnacle Boy,1
+1,40,40,Mermaid Man and Barnacle Boy II,TV Announcer,Minor,Mermaid Man,2
+2,41,1,Your Shoe's Untied,Mr. Krabs,Main,SpongeBob,2
+2,41,1,Your Shoe's Untied,Mr. Krabs,Main,Squidward,1
+2,41,1,Your Shoe's Untied,Patrick,Main,SpongeBob,5
+2,41,1,Your Shoe's Untied,SpongeBob,Main,Flying Dutchman,2
+2,41,1,Your Shoe's Untied,SpongeBob,Main,Gary,7
+2,41,1,Your Shoe's Untied,SpongeBob,Main,Mr. Krabs,1
+2,41,1,Your Shoe's Untied,SpongeBob,Main,Patrick,6
+2,41,1,Your Shoe's Untied,SpongeBob,Main,Squidward,6
+2,41,1,Your Shoe's Untied,Squidward,Main,SpongeBob,7
+2,42,2,Squid's Day Off,Dr. Gill Gilliam,Minor,Mr. Krabs,1
+2,42,2,Squid's Day Off,Mr. Krabs,Main,SpongeBob,1
+2,42,2,Squid's Day Off,Mr. Krabs,Main,Squidward,1
+2,42,2,Squid's Day Off,Patrick,Main,SpongeBob,2
+2,42,2,Squid's Day Off,Patrick,Main,Squidward,1
+2,42,2,Squid's Day Off,SpongeBob,Main,Mr. Krabs,2
+2,42,2,Squid's Day Off,SpongeBob,Main,Patrick,1
+2,42,2,Squid's Day Off,SpongeBob,Main,Squidward,8
+2,42,2,Squid's Day Off,Squidward,Main,Mr. Krabs,3
+2,42,2,Squid's Day Off,Squidward,Main,SpongeBob,10
+2,43,3,Something Smells,Patrick,Main,SpongeBob,7
+2,43,3,Something Smells,SpongeBob,Main,Gary,6
+2,43,3,Something Smells,SpongeBob,Main,Patrick,17
+2,43,3,Something Smells,SpongeBob,Main,Squidward,1
+2,44,4,Bossy Boots,Mr. Krabs,Main,Pearl,3
+2,44,4,Bossy Boots,Mr. Krabs,Main,SpongeBob,3
+2,44,4,Bossy Boots,Pearl,Main,SpongeBob,13
+2,44,4,Bossy Boots,Pearl,Main,Squidward,1
+2,44,4,Bossy Boots,SpongeBob,Main,Gary,1
+2,44,4,Bossy Boots,SpongeBob,Main,Mr. Krabs,11
+2,44,4,Bossy Boots,SpongeBob,Main,Pearl,13
+2,44,4,Bossy Boots,SpongeBob,Main,Squidward,4
+2,44,4,Bossy Boots,Squidward,Main,SpongeBob,4
+2,44,4,Bossy Boots,Woman,Minor,Mr. Krabs,1
+2,45,5,Big Pink Loser,Delivery Guy,Minor,SpongeBob,1
+2,45,5,Big Pink Loser,Patrick,Main,Mr. Krabs,1
+2,45,5,Big Pink Loser,Patrick,Main,SpongeBob,5
+2,45,5,Big Pink Loser,SpongeBob,Main,Gary,1
+2,45,5,Big Pink Loser,SpongeBob,Main,Mr. Krabs,1
+2,45,5,Big Pink Loser,SpongeBob,Main,Patrick,19
+2,45,5,Big Pink Loser,SpongeBob,Main,Squidward,1
+2,46,6,Bubble Buddy,Bubble Buddy,Recurring,SpongeBob,1
+2,46,6,Bubble Buddy,French Narrator,Framing,SpongeBob,1
+2,46,6,Bubble Buddy,Larry,Recurring,SpongeBob,1
+2,46,6,Bubble Buddy,Mr. Krabs,Main,Squidward,4
+2,46,6,Bubble Buddy,Patrick,Main,SpongeBob,1
+2,46,6,Bubble Buddy,Sandy,Main,SpongeBob,1
+2,46,6,Bubble Buddy,SpongeBob,Main,Mr. Krabs,2
+2,46,6,Bubble Buddy,SpongeBob,Main,Patrick,1
+2,46,6,Bubble Buddy,SpongeBob,Main,Pearl,1
+2,46,6,Bubble Buddy,SpongeBob,Main,Sandy,1
+2,46,6,Bubble Buddy,SpongeBob,Main,Squidward,12
+2,46,6,Bubble Buddy,Squidward,Main,Mr. Krabs,2
+2,46,6,Bubble Buddy,Squidward,Main,SpongeBob,2
+2,47,7,Dying For Pie,Mr. Krabs,Main,Squidward,3
+2,47,7,Dying For Pie,SpongeBob,Main,Gary,1
+2,47,7,Dying For Pie,SpongeBob,Main,Mr. Krabs,4
+2,47,7,Dying For Pie,SpongeBob,Main,Squidward,19
+2,47,7,Dying For Pie,Squidward,Main,Mr. Krabs,5
+2,47,7,Dying For Pie,Squidward,Main,SpongeBob,2
+2,48,8,Imitation Krabs,Fish Robot,Minor,SpongeBob,1
+2,48,8,Imitation Krabs,Mr. Krabs,Main,Plankton,3
+2,48,8,Imitation Krabs,Mr. Krabs,Main,SpongeBob,13
+2,48,8,Imitation Krabs,Mr. Krabs,Main,Squidward,1
+2,48,8,Imitation Krabs,Plankton,Main,Mr. Krabs,6
+2,48,8,Imitation Krabs,Robot Krabs,Minor,Mr. Krabs,2
+2,48,8,Imitation Krabs,Robot Krabs,Minor,SpongeBob,2
+2,48,8,Imitation Krabs,Robot Krabs,Minor,Squidward,1
+2,48,8,Imitation Krabs,SpongeBob,Main,Mr. Krabs,23
+2,48,8,Imitation Krabs,SpongeBob,Main,Plankton,3
+2,48,8,Imitation Krabs,Squidward,Main,Mr. Krabs,3
+2,49,9,Wormy,Mr. Krabs,Main,SpongeBob,1
+2,49,9,Wormy,Narrator,Framing,Patrick,1
+2,49,9,Wormy,Narrator,Framing,Sandy,1
+2,49,9,Wormy,Narrator,Framing,SpongeBob,1
+2,49,9,Wormy,Patrick,Main,Mr. Krabs,2
+2,49,9,Wormy,Patrick,Main,Sandy,1
+2,49,9,Wormy,Patrick,Main,SpongeBob,2
+2,49,9,Wormy,Patrick,Main,Squidward,1
+2,49,9,Wormy,Sandy,Main,SpongeBob,1
+2,49,9,Wormy,SpongeBob,Main,Mr. Krabs,3
+2,49,9,Wormy,SpongeBob,Main,Patrick,10
+2,49,9,Wormy,SpongeBob,Main,Sandy,4
+2,49,9,Wormy,SpongeBob,Main,Squidward,2
+2,49,9,Wormy,Wormy,Minor,Mr. Krabs,1
+2,49,9,Wormy,Wormy,Minor,Patrick,2
+2,49,9,Wormy,Wormy,Minor,Squidward,1
+2,50,10,Patty Hype,Angel SpongeBob,Minor,Mr. Krabs,1
+2,50,10,Patty Hype,Franco,Minor,Mr. Krabs,1
+2,50,10,Patty Hype,Mr. Krabs,Main,SpongeBob,8
+2,50,10,Patty Hype,Mr. Krabs,Main,Squidward,3
+2,50,10,Patty Hype,Patrick,Main,SpongeBob,1
+2,50,10,Patty Hype,Realistic Fish Head,Minor,SpongeBob,1
+2,50,10,Patty Hype,SpongeBob,Main,Mr. Krabs,16
+2,50,10,Patty Hype,SpongeBob,Main,Patrick,3
+2,51,11,Grandma's Kisses,Grandma,Recurring,Patrick,3
+2,51,11,Grandma's Kisses,Grandma,Recurring,SpongeBob,11
+2,51,11,Grandma's Kisses,Patrick,Main,SpongeBob,4
+2,51,11,Grandma's Kisses,SpongeBob,Main,Patrick,7
+2,51,11,Grandma's Kisses,SpongeBob,Main,Squidward,2
+2,51,11,Grandma's Kisses,Squidward,Main,SpongeBob,2
+2,52,12,Squidville,Angry Squid,Minor,Squidward,1
+2,52,12,Squidville,Patrick,Main,Squidward,2
+2,52,12,Squidville,Policeman,Minor,Squidward,1
+2,52,12,Squidville,SpongeBob,Main,Patrick,7
+2,52,12,Squidville,SpongeBob,Main,Squidward,11
+2,52,12,Squidville,Squidward,Main,SpongeBob,3
+2,53,13,Pre-Hibernation Week,Clay,Minor,SpongeBob,1
+2,53,13,Pre-Hibernation Week,Sandy,Main,SpongeBob,22
+2,53,13,Pre-Hibernation Week,SpongeBob,Main,Gary,3
+2,53,13,Pre-Hibernation Week,SpongeBob,Main,Mr. Krabs,1
+2,53,13,Pre-Hibernation Week,SpongeBob,Main,Sandy,16
+2,53,13,Pre-Hibernation Week,Squidward,Main,SpongeBob,1
+2,54,14,Life of Crime,Patrick,Main,Sandy,1
+2,54,14,Life of Crime,Patrick,Main,SpongeBob,5
+2,54,14,Life of Crime,SpongeBob,Main,Gary,1
+2,54,14,Life of Crime,SpongeBob,Main,Mr. Krabs,3
+2,54,14,Life of Crime,SpongeBob,Main,Mrs. Puff,1
+2,54,14,Life of Crime,SpongeBob,Main,Patrick,8
+2,54,14,Life of Crime,SpongeBob,Main,Pearl,1
+2,54,14,Life of Crime,SpongeBob,Main,Plankton,1
+2,54,14,Life of Crime,SpongeBob,Main,Sandy,1
+2,54,14,Life of Crime,SpongeBob,Main,Squidward,2
+2,55,15,Christmas Who?,Citizens,Group,Squidward,1
+2,55,15,Christmas Who?,Mr. Krabs,Main,Squidward,1
+2,55,15,Christmas Who?,Narrator,Framing,SpongeBob,1
+2,55,15,Christmas Who?,Patchy,Framing,Patrick,2
+2,55,15,Christmas Who?,Patchy,Framing,Sandy,1
+2,55,15,Christmas Who?,Patchy,Framing,SpongeBob,7
+2,55,15,Christmas Who?,Patchy,Framing,Squidward,1
+2,55,15,Christmas Who?,Patrick,Main,SpongeBob,3
+2,55,15,Christmas Who?,Sandy,Main,SpongeBob,1
+2,55,15,Christmas Who?,Santa,Minor,Squidward,1
+2,55,15,Christmas Who?,SpongeBob,Main,Mr. Krabs,2
+2,55,15,Christmas Who?,SpongeBob,Main,Patrick,4
+2,55,15,Christmas Who?,SpongeBob,Main,Sandy,3
+2,55,15,Christmas Who?,SpongeBob,Main,Squidward,17
+2,55,15,Christmas Who?,Squidward,Main,Patrick,1
+2,55,15,Christmas Who?,Squidward,Main,SpongeBob,16
+2,56,16,Survival of the Idiots,Patrick,Main,Sandy,7
+2,56,16,Survival of the Idiots,Patrick,Main,SpongeBob,9
+2,56,16,Survival of the Idiots,Sandy,Main,Larry,2
+2,56,16,Survival of the Idiots,Sandy,Main,Patrick,2
+2,56,16,Survival of the Idiots,Sandy,Main,SpongeBob,3
+2,56,16,Survival of the Idiots,SpongeBob,Main,Patrick,12
+2,56,16,Survival of the Idiots,SpongeBob,Main,Sandy,22
+2,57,17,Dumped,Patrick,Main,Gary,13
+2,57,17,Dumped,Patrick,Main,SpongeBob,9
+2,57,17,Dumped,SpongeBob,Main,Gary,47
+2,57,17,Dumped,SpongeBob,Main,Patrick,5
+2,57,17,Dumped,SpongeBob,Main,Squidward,1
+2,58,18,No Free Rides,French Narrator,Framing,SpongeBob,2
+2,58,18,No Free Rides,Mr. SquarePants,Recurring,Mrs. Puff,3
+2,58,18,No Free Rides,Mr. SquarePants,Recurring,SpongeBob,1
+2,58,18,No Free Rides,Mrs. Puff,Main,SpongeBob,8
+2,58,18,No Free Rides,Mrs. SquarePants,Recurring,Mrs. Puff,1
+2,58,18,No Free Rides,SpongeBob,Main,Mrs. Puff,9
+2,59,19,I'm Your Biggest Fanatic,Patrick,Main,SpongeBob,3
+2,59,19,I'm Your Biggest Fanatic,SpongeBob,Main,Patrick,2
+2,60,20,Mermaid Man and Barnacle Boy III,Johnny,Minor,Barnacle Boy,1
+2,60,20,Mermaid Man and Barnacle Boy III,Johnny,Minor,Mermaid Man,1
+2,60,20,Mermaid Man and Barnacle Boy III,Man-Ray,Recurring,Patrick,1
+2,60,20,Mermaid Man and Barnacle Boy III,Man-Ray,Recurring,SpongeBob,1
+2,60,20,Mermaid Man and Barnacle Boy III,Patrick,Main,Barnacle Boy,1
+2,60,20,Mermaid Man and Barnacle Boy III,Patrick,Main,SpongeBob,4
+2,60,20,Mermaid Man and Barnacle Boy III,SpongeBob,Main,Barnacle Boy,3
+2,60,20,Mermaid Man and Barnacle Boy III,SpongeBob,Main,Mermaid Man,5
+2,60,20,Mermaid Man and Barnacle Boy III,SpongeBob,Main,Patrick,16
+2,61,21,Squirrel Jokes,Mr. Krabs,Main,SpongeBob,2
+2,61,21,Squirrel Jokes,Patrick,Main,Sandy,2
+2,61,21,Squirrel Jokes,Patrick,Main,SpongeBob,1
+2,61,21,Squirrel Jokes,Sandy,Main,SpongeBob,9
+2,61,21,Squirrel Jokes,SpongeBob,Main,Mr. Krabs,1
+2,61,21,Squirrel Jokes,SpongeBob,Main,Patrick,1
+2,61,21,Squirrel Jokes,SpongeBob,Main,Sandy,18
+2,62,22,Pressure,Mr. Krabs,Main,Squidward,5
+2,62,22,Pressure,Patrick,Main,Sandy,1
+2,62,22,Pressure,Patrick,Main,SpongeBob,1
+2,62,22,Pressure,Patrick,Main,Squidward,4
+2,62,22,Pressure,Sandy,Main,Patrick,1
+2,62,22,Pressure,Sandy,Main,SpongeBob,5
+2,62,22,Pressure,SpongeBob,Main,Mr. Krabs,3
+2,62,22,Pressure,SpongeBob,Main,Patrick,2
+2,62,22,Pressure,SpongeBob,Main,Sandy,7
+2,62,22,Pressure,SpongeBob,Main,Squidward,7
+2,63,23,The Smoking Peanut,Patrick,Main,SpongeBob,5
+2,63,23,The Smoking Peanut,Policefish #1,Minor,SpongeBob,1
+2,63,23,The Smoking Peanut,Policefish #2,Minor,Patrick,1
+2,63,23,The Smoking Peanut,Sandy,Main,SpongeBob,3
+2,63,23,The Smoking Peanut,SpongeBob,Main,Gary,1
+2,63,23,The Smoking Peanut,SpongeBob,Main,Mr. Krabs,1
+2,63,23,The Smoking Peanut,SpongeBob,Main,Patrick,11
+2,63,23,The Smoking Peanut,SpongeBob,Main,Sandy,3
+2,63,23,The Smoking Peanut,SpongeBob,Main,Squidward,4
+2,63,23,The Smoking Peanut,Squidward,Main,SpongeBob,1
+2,63,23,The Smoking Peanut,Zoo Worker #1,Minor,Mr. Krabs,1
+2,64,24,Shanghaied,French Narrator,Framing,SpongeBob,2
+2,64,24,Shanghaied,Patrick,Main,SpongeBob,3
+2,64,24,Shanghaied,Patrick,Main,Squidward,2
+2,64,24,Shanghaied,SpongeBob,Main,Flying Dutchman,4
+2,64,24,Shanghaied,SpongeBob,Main,Patrick,3
+2,64,24,Shanghaied,SpongeBob,Main,Squidward,12
+2,64,24,Shanghaied,Squidward,Main,SpongeBob,1
+2,65,25,Gary Takes A Bath,SpongeBob,Main,Gary,28
+2,66,26,Welcome to the Chum Bucket,French Narrator,Framing,SpongeBob,1
+2,66,26,Welcome to the Chum Bucket,Karen,Main,SpongeBob,1
+2,66,26,Welcome to the Chum Bucket,Mr. Krabs,Main,Plankton,3
+2,66,26,Welcome to the Chum Bucket,Mr. Krabs,Main,SpongeBob,3
+2,66,26,Welcome to the Chum Bucket,Plankton,Main,Mr. Krabs,4
+2,66,26,Welcome to the Chum Bucket,Plankton,Main,SpongeBob,8
+2,66,26,Welcome to the Chum Bucket,SpongeBob,Main,Mr. Krabs,14
+2,66,26,Welcome to the Chum Bucket,SpongeBob,Main,Plankton,3
+2,67,27,Frankendoodle,DoodleBob,Minor,SpongeBob,1
+2,67,27,Frankendoodle,Patrick,Main,SpongeBob,6
+2,67,27,Frankendoodle,Patrick,Main,Squidward,3
+2,67,27,Frankendoodle,SpongeBob,Main,Gary,1
+2,67,27,Frankendoodle,SpongeBob,Main,Patrick,16
+2,67,27,Frankendoodle,SpongeBob,Main,Squidward,3
+2,67,27,Frankendoodle,Squidward,Main,SpongeBob,2
+2,68,28,The Secret Box,Patrick,Main,SpongeBob,13
+2,68,28,The Secret Box,Patrick,Main,Squidward,1
+2,68,28,The Secret Box,SpongeBob,Main,Gary,3
+2,68,28,The Secret Box,SpongeBob,Main,Patrick,19
+2,69,29,Band Geeks,SpongeBob,Main,Larry,1
+2,69,29,Band Geeks,SpongeBob,Main,Squidward,5
+2,69,29,Band Geeks,Squidward,Main,Patrick,1
+2,69,29,Band Geeks,Squidward,Main,Plankton,1
+2,69,29,Band Geeks,Squidward,Main,SpongeBob,1
+2,69,29,Band Geeks,Squidward,Main,Squilliam,1
+2,69,29,Band Geeks,Squilliam,Recurring,Squidward,1
+2,70,30,Graveyard Shift,Mr. Krabs,Main,Squidward,1
+2,70,30,Graveyard Shift,SpongeBob,Main,Squidward,9
+2,70,30,Graveyard Shift,Squidward,Main,Mr. Krabs,2
+2,70,30,Graveyard Shift,Squidward,Main,SpongeBob,7
+2,71,31,Krusty Love,Mr. Krabs,Main,Mrs. Puff,17
+2,71,31,Krusty Love,Mr. Krabs,Main,SpongeBob,27
+2,71,31,Krusty Love,Mr. Krabs,Main,Squidward,1
+2,71,31,Krusty Love,Mrs. Puff,Main,Mr. Krabs,9
+2,71,31,Krusty Love,Mrs. Puff,Main,SpongeBob,4
+2,71,31,Krusty Love,SpongeBob,Main,Mr. Krabs,21
+2,71,31,Krusty Love,SpongeBob,Main,Mrs. Puff,10
+2,72,32,Procrastination,Clock,Minor,SpongeBob,1
+2,72,32,Procrastination,Easy Chair,Minor,SpongeBob,1
+2,72,32,Procrastination,House,Minor,SpongeBob,2
+2,72,32,Procrastination,Mailman,Minor,SpongeBob,1
+2,72,32,Procrastination,Mrs. Puff,Main,SpongeBob,2
+2,72,32,Procrastination,Patrick,Main,SpongeBob,2
+2,72,32,Procrastination,Realistic Fish Head,Minor,SpongeBob,1
+2,72,32,Procrastination,SpongeBob,Main,Gary,8
+2,72,32,Procrastination,SpongeBob,Main,Mrs. Puff,4
+2,72,32,Procrastination,SpongeBob,Main,Patrick,2
+2,73,33,Sailor Mouth,Mr. Krabs,Main,Patrick,1
+2,73,33,Sailor Mouth,Mr. Krabs,Main,SpongeBob,2
+2,73,33,Sailor Mouth,Mr. Krabs,Main,Squidward,1
+2,73,33,Sailor Mouth,Patrick,Main,Mr. Krabs,8
+2,73,33,Sailor Mouth,Patrick,Main,SpongeBob,7
+2,73,33,Sailor Mouth,Patrick,Main,Squidward,1
+2,73,33,Sailor Mouth,SpongeBob,Main,Gary,1
+2,73,33,Sailor Mouth,SpongeBob,Main,Mr. Krabs,15
+2,73,33,Sailor Mouth,SpongeBob,Main,Patrick,17
+2,73,33,Sailor Mouth,SpongeBob,Main,Squidward,3
+2,73,33,Sailor Mouth,Squidward,Main,SpongeBob,1
+2,74,34,Artist Unknown,SpongeBob,Main,Squidward,16
+2,74,34,Artist Unknown,Squidward,Main,SpongeBob,12
+2,75,35,Jellyfish Hunter,Mr. Krabs,Main,SpongeBob,4
+2,75,35,Jellyfish Hunter,Mr. Krabs,Main,Squidward,1
+2,75,35,Jellyfish Hunter,SpongeBob,Main,Gary,4
+2,75,35,Jellyfish Hunter,SpongeBob,Main,Mr. Krabs,9
+2,76,36,The Fry Cook Games,Fish Head,Minor,Mr. Krabs,4
+2,76,36,The Fry Cook Games,Fish Head,Minor,Patrick,1
+2,76,36,The Fry Cook Games,Fish Head,Minor,Plankton,4
+2,76,36,The Fry Cook Games,Fish Head,Minor,SpongeBob,1
+2,76,36,The Fry Cook Games,Mr. Krabs,Main,Plankton,2
+2,76,36,The Fry Cook Games,Mr. Krabs,Main,SpongeBob,1
+2,76,36,The Fry Cook Games,Patrick,Main,SpongeBob,2
+2,76,36,The Fry Cook Games,Plankton,Main,Mr. Krabs,2
+2,76,36,The Fry Cook Games,Plankton,Main,Patrick,1
+2,76,36,The Fry Cook Games,SpongeBob,Main,Mr. Krabs,3
+2,76,36,The Fry Cook Games,SpongeBob,Main,Patrick,8
+2,77,37,Squid on Strike,Both,Group,Mr. Krabs,1
+2,77,37,Squid on Strike,Fish #2,Minor,SpongeBob,1
+2,77,37,Squid on Strike,Mr. Krabs,Main,SpongeBob,3
+2,77,37,Squid on Strike,Mr. Krabs,Main,Squidward,7
+2,77,37,Squid on Strike,SpongeBob,Main,Mr. Krabs,6
+2,77,37,Squid on Strike,SpongeBob,Main,Squidward,27
+2,77,37,Squid on Strike,Squidward,Main,Mr. Krabs,6
+2,77,37,Squid on Strike,Squidward,Main,SpongeBob,12
+2,77,37,Squid on Strike,Teenagers,Group,Mr. Krabs,1
+2,78,38,"Sandy, SpongeBob and the Worm",Mr. Krabs,Main,Sandy,1
+2,78,38,"Sandy, SpongeBob and the Worm",Sandy,Main,Patrick,1
+2,78,38,"Sandy, SpongeBob and the Worm",Sandy,Main,SpongeBob,12
+2,78,38,"Sandy, SpongeBob and the Worm",SpongeBob,Main,Sandy,19
+3,79,1,The Algae's Always Greener,Mr. Krabs,Main,Plankton,2
+3,79,1,The Algae's Always Greener,Mr. Krabs,Main,Squidward,1
+3,79,1,The Algae's Always Greener,Plankton,Main,Karen,1
+3,79,1,The Algae's Always Greener,Plankton,Main,Mr. Krabs,4
+3,79,1,The Algae's Always Greener,Plankton,Main,SpongeBob,3
+3,79,1,The Algae's Always Greener,Plankton,Main,Squidward,1
+3,79,1,The Algae's Always Greener,SpongeBob,Main,Mr. Krabs,2
+3,79,1,The Algae's Always Greener,SpongeBob,Main,Plankton,6
+3,79,1,The Algae's Always Greener,SpongeBob,Main,Squidward,2
+3,79,1,The Algae's Always Greener,Squidward,Main,SpongeBob,1
+3,80,2,SpongeGuard on Duty,Larry,Recurring,SpongeBob,6
+3,80,2,SpongeGuard on Duty,Scooter,Minor,Larry,1
+3,80,2,SpongeGuard on Duty,SpongeBob,Main,Larry,7
+3,80,2,SpongeGuard on Duty,SpongeBob,Main,Patrick,8
+3,81,3,Club SpongeBob,Patrick,Main,Squidward,3
+3,81,3,Club SpongeBob,SpongeBob,Main,Patrick,1
+3,81,3,Club SpongeBob,SpongeBob,Main,Squidward,9
+3,81,3,Club SpongeBob,Squidward,Main,Patrick,3
+3,81,3,Club SpongeBob,Squidward,Main,SpongeBob,7
+3,82,4,My Pretty Seahorse,Mr. Krabs,Main,SpongeBob,5
+3,82,4,My Pretty Seahorse,Mr. Krabs,Main,Squidward,2
+3,82,4,My Pretty Seahorse,Patrick,Main,SpongeBob,1
+3,82,4,My Pretty Seahorse,Scooter,Minor,Mr. Krabs,1
+3,82,4,My Pretty Seahorse,SpongeBob,Main,Mr. Krabs,10
+3,82,4,My Pretty Seahorse,SpongeBob,Main,Patrick,2
+3,82,4,My Pretty Seahorse,SpongeBob,Main,Squidward,6
+3,82,4,My Pretty Seahorse,Squidward,Main,Mr. Krabs,1
+3,82,4,My Pretty Seahorse,Squidward,Main,SpongeBob,3
+3,83,5,Just One Bite,SpongeBob,Main,Patrick,1
+3,83,5,Just One Bite,SpongeBob,Main,Squidward,14
+3,83,5,Just One Bite,Squidward,Main,Patrick,1
+3,83,5,Just One Bite,Squidward,Main,SpongeBob,6
+3,84,6,The Bully,Flats,Minor,SpongeBob,1
+3,84,6,The Bully,Mrs. Puff,Main,SpongeBob,9
+3,84,6,The Bully,Patrick,Main,SpongeBob,1
+3,84,6,The Bully,SpongeBob,Main,Gary,7
+3,84,6,The Bully,SpongeBob,Main,Mrs. Puff,8
+3,84,6,The Bully,SpongeBob,Main,Patrick,5
+3,85,7,Nasty Patty,Mr. Krabs,Main,SpongeBob,5
+3,85,7,Nasty Patty,Narrator,Framing,Mr. Krabs,1
+3,85,7,Nasty Patty,Narrator,Framing,SpongeBob,1
+3,85,7,Nasty Patty,Policeman,Minor,Mr. Krabs,1
+3,85,7,Nasty Patty,SpongeBob,Main,Mr. Krabs,10
+3,86,8,Idiot Box,Mailfish,Minor,SpongeBob,1
+3,86,8,Idiot Box,Patrick,Main,SpongeBob,2
+3,86,8,Idiot Box,Patrick,Main,Squidward,1
+3,86,8,Idiot Box,SpongeBob,Main,Gary,1
+3,86,8,Idiot Box,SpongeBob,Main,Patrick,12
+3,86,8,Idiot Box,SpongeBob,Main,Squidward,12
+3,86,8,Idiot Box,Squidward,Main,Patrick,1
+3,86,8,Idiot Box,Squidward,Main,SpongeBob,2
+3,87,9,Mermaid Man and Barnacle Boy IV,Barnacle Boy,Recurring,Mermaid Man,2
+3,87,9,Mermaid Man and Barnacle Boy IV,Larry,Recurring,SpongeBob,1
+3,87,9,Mermaid Man and Barnacle Boy IV,Mermaid Man,Recurring,Barnacle Boy,1
+3,87,9,Mermaid Man and Barnacle Boy IV,Mrs. Puff,Main,SpongeBob,1
+3,87,9,Mermaid Man and Barnacle Boy IV,Mrs. SquarePants,Recurring,SpongeBob,1
+3,87,9,Mermaid Man and Barnacle Boy IV,Nancy,Minor,SpongeBob,2
+3,87,9,Mermaid Man and Barnacle Boy IV,Nat,Minor,SpongeBob,1
+3,87,9,Mermaid Man and Barnacle Boy IV,Patrick,Main,SpongeBob,3
+3,87,9,Mermaid Man and Barnacle Boy IV,Patrick,Main,Squidward,1
+3,87,9,Mermaid Man and Barnacle Boy IV,Sandy,Main,SpongeBob,1
+3,87,9,Mermaid Man and Barnacle Boy IV,SpongeBob,Main,Barnacle Boy,2
+3,87,9,Mermaid Man and Barnacle Boy IV,SpongeBob,Main,Mermaid Man,8
+3,87,9,Mermaid Man and Barnacle Boy IV,SpongeBob,Main,Patrick,12
+3,87,9,Mermaid Man and Barnacle Boy IV,SpongeBob,Main,Sandy,2
+3,87,9,Mermaid Man and Barnacle Boy IV,SpongeBob,Main,Squidward,4
+3,87,9,Mermaid Man and Barnacle Boy IV,Squidward,Main,Barnacle Boy,1
+3,87,9,Mermaid Man and Barnacle Boy IV,Squidward,Main,Mermaid Man,5
+3,87,9,Mermaid Man and Barnacle Boy IV,Squidward,Main,SpongeBob,3
+3,88,10,Doing Time,Donna,Minor,Mrs. Puff,1
+3,88,10,Doing Time,Guard #1,Minor,Mrs. Puff,5
+3,88,10,Doing Time,Mrs. Puff,Main,SpongeBob,14
+3,88,10,Doing Time,Patrick,Main,Mrs. Puff,2
+3,88,10,Doing Time,Patrick,Main,SpongeBob,1
+3,88,10,Doing Time,SpongeBob,Main,Mrs. Puff,14
+3,88,10,Doing Time,SpongeBob,Main,Patrick,8
+3,88,10,Doing Time,Woman,Minor,Mrs. Puff,1
+3,89,11,Snowball Effect,Patrick,Main,Mr. Krabs,1
+3,89,11,Snowball Effect,Patrick,Main,SpongeBob,8
+3,89,11,Snowball Effect,Patrick,Main,Squidward,5
+3,89,11,Snowball Effect,SpongeBob,Main,Mr. Krabs,1
+3,89,11,Snowball Effect,SpongeBob,Main,Patrick,6
+3,89,11,Snowball Effect,SpongeBob,Main,Squidward,8
+3,89,11,Snowball Effect,Squidward,Main,Patrick,9
+3,89,11,Snowball Effect,Squidward,Main,SpongeBob,8
+3,90,12,One Krab's Trash,Fish #4,Minor,Mr. Krabs,1
+3,90,12,One Krab's Trash,Mr. Krabs,Main,Patrick,1
+3,90,12,One Krab's Trash,Mr. Krabs,Main,SpongeBob,7
+3,90,12,One Krab's Trash,Mr. Krabs,Main,Squidward,2
+3,90,12,One Krab's Trash,Narrator,Framing,Mr. Krabs,1
+3,90,12,One Krab's Trash,SpongeBob,Main,Mr. Krabs,9
+3,90,12,One Krab's Trash,SpongeBob,Main,Patrick,1
+3,91,13,As Seen on TV,Amy,Minor,Mr. Krabs,1
+3,91,13,As Seen on TV,Citizen,Minor,SpongeBob,1
+3,91,13,As Seen on TV,Jen,Minor,Mr. Krabs,1
+3,91,13,As Seen on TV,Mr. Krabs,Main,SpongeBob,4
+3,91,13,As Seen on TV,Mr. Krabs,Main,Squidward,5
+3,91,13,As Seen on TV,SpongeBob,Main,Gary,4
+3,91,13,As Seen on TV,SpongeBob,Main,Mr. Krabs,3
+3,91,13,As Seen on TV,SpongeBob,Main,Squidward,5
+3,91,13,As Seen on TV,Squidward,Main,Mr. Krabs,4
+3,91,13,As Seen on TV,Squidward,Main,SpongeBob,2
+3,92,14,Can You Spare a Dime?,Fish,Minor,Squidward,1
+3,92,14,Can You Spare a Dime?,Mr. Krabs,Main,Squidward,2
+3,92,14,Can You Spare a Dime?,SpongeBob,Main,Gary,2
+3,92,14,Can You Spare a Dime?,SpongeBob,Main,Squidward,10
+3,92,14,Can You Spare a Dime?,Squidward,Main,Mr. Krabs,2
+3,92,14,Can You Spare a Dime?,Squidward,Main,SpongeBob,10
+3,93,15,No Weenies Allowed,Patrick,Main,SpongeBob,2
+3,93,15,No Weenies Allowed,Sandy,Main,SpongeBob,6
+3,93,15,No Weenies Allowed,SpongeBob,Main,Patrick,2
+3,93,15,No Weenies Allowed,SpongeBob,Main,Sandy,6
+3,93,15,No Weenies Allowed,Tough Fish #7,Minor,SpongeBob,1
+3,94,16,Squilliam Returns,Mr. Krabs,Main,Squidward,1
+3,94,16,Squilliam Returns,Mr. Krabs,Main,Squilliam,1
+3,94,16,Squilliam Returns,SpongeBob,Main,Squidward,2
+3,94,16,Squilliam Returns,Squidward,Main,Mr. Krabs,7
+3,94,16,Squilliam Returns,Squidward,Main,Patrick,4
+3,94,16,Squilliam Returns,Squidward,Main,SpongeBob,6
+3,94,16,Squilliam Returns,Squidward,Main,Squilliam,12
+3,94,16,Squilliam Returns,Squilliam,Recurring,Squidward,7
+3,95,17,Krab Borg,Mr. Krabs,Main,Pearl,1
+3,95,17,Krab Borg,Mr. Krabs,Main,SpongeBob,2
+3,95,17,Krab Borg,Mr. Krabs,Main,Squidward,5
+3,95,17,Krab Borg,SpongeBob,Main,Gary,7
+3,95,17,Krab Borg,SpongeBob,Main,Mr. Krabs,14
+3,95,17,Krab Borg,SpongeBob,Main,Squidward,15
+3,95,17,Krab Borg,Squidward,Main,Mr. Krabs,9
+3,95,17,Krab Borg,Squidward,Main,SpongeBob,16
+3,96,18,Rock-A-Bye Bivalve,Patrick,Main,SpongeBob,7
+3,96,18,Rock-A-Bye Bivalve,SpongeBob,Main,Gary,1
+3,96,18,Rock-A-Bye Bivalve,SpongeBob,Main,Patrick,15
+3,97,19,Wet Painters,Mr. Krabs,Main,SpongeBob,2
+3,97,19,Wet Painters,Patrick,Main,Mr. Krabs,4
+3,97,19,Wet Painters,Patrick,Main,SpongeBob,12
+3,97,19,Wet Painters,SpongeBob,Main,Mr. Krabs,13
+3,97,19,Wet Painters,SpongeBob,Main,Patrick,20
+3,97,19,Wet Painters,SpongeBob,Main,Squidward,1
+3,98,20,Krusty Krab Training Video,Narrator,Framing,Mr. Krabs,6
+3,98,20,Krusty Krab Training Video,Narrator,Framing,Plankton,1
+3,98,20,Krusty Krab Training Video,Narrator,Framing,SpongeBob,8
+3,98,20,Krusty Krab Training Video,Narrator,Framing,Squidward,9
+3,98,20,Krusty Krab Training Video,Patrick,Main,Squidward,3
+3,98,20,Krusty Krab Training Video,Plankton,Main,Mr. Krabs,3
+3,98,20,Krusty Krab Training Video,SpongeBob,Main,Mr. Krabs,1
+3,98,20,Krusty Krab Training Video,Squidward,Main,Mr. Krabs,1
+3,98,20,Krusty Krab Training Video,Squidward,Main,Patrick,2
+3,99,21,Party Pooper Pants,Husband,Minor,SpongeBob,1
+3,99,21,Party Pooper Pants,Larry,Recurring,SpongeBob,1
+3,99,21,Party Pooper Pants,Lou,Minor,SpongeBob,1
+3,99,21,Party Pooper Pants,Mr. Krabs,Main,Patrick,2
+3,99,21,Party Pooper Pants,Mr. Krabs,Main,Plankton,2
+3,99,21,Party Pooper Pants,Mr. Krabs,Main,SpongeBob,1
+3,99,21,Party Pooper Pants,Mr. Krabs,Main,Squidward,1
+3,99,21,Party Pooper Pants,Narrator,Framing,SpongeBob,3
+3,99,21,Party Pooper Pants,Patrick,Main,SpongeBob,5
+3,99,21,Party Pooper Pants,Pearl,Main,SpongeBob,1
+3,99,21,Party Pooper Pants,Scooter,Minor,SpongeBob,1
+3,99,21,Party Pooper Pants,SpongeBob,Main,Gary,10
+3,99,21,Party Pooper Pants,SpongeBob,Main,Mr. Krabs,2
+3,99,21,Party Pooper Pants,SpongeBob,Main,Patrick,6
+3,99,21,Party Pooper Pants,SpongeBob,Main,Squidward,1
+3,100,22,Chocolate With Nuts,Patrick,Main,SpongeBob,1
+3,100,22,Chocolate With Nuts,SpongeBob,Main,Gary,6
+3,100,22,Chocolate With Nuts,SpongeBob,Main,Patrick,12
+3,100,22,Chocolate With Nuts,SpongeBob,Main,Squidward,1
+3,101,23,Mermaid Man and Barnacle Boy V,Barnacle Man,Minor,Barnacle Boy,1
+3,101,23,Mermaid Man and Barnacle Boy V,Barnacle Man,Minor,Mermaid Man,2
+3,101,23,Mermaid Man and Barnacle Boy V,Johnny,Minor,Barnacle Boy,1
+3,101,23,Mermaid Man and Barnacle Boy V,Narrator,Framing,Barnacle Boy,1
+3,101,23,Mermaid Man and Barnacle Boy V,Narrator,Framing,Mermaid Man,1
+3,101,23,Mermaid Man and Barnacle Boy V,Realistic Fish Head,Minor,Mermaid Man,1
+3,101,23,Mermaid Man and Barnacle Boy V,SpongeBob,Main,Barnacle Boy,1
+3,101,23,Mermaid Man and Barnacle Boy V,SpongeBob,Main,Mermaid Man,4
+3,102,24,New Student Starfish,Mrs. Puff,Main,SpongeBob,5
+3,102,24,New Student Starfish,Patrick,Main,Mrs. Puff,1
+3,102,24,New Student Starfish,Patrick,Main,SpongeBob,10
+3,102,24,New Student Starfish,SpongeBob,Main,Gary,1
+3,102,24,New Student Starfish,SpongeBob,Main,Mrs. Puff,1
+3,102,24,New Student Starfish,SpongeBob,Main,Patrick,17
+3,103,25,Clams,Mr. Krabs,Main,SpongeBob,5
+3,103,25,Clams,Mr. Krabs,Main,Squidward,3
+3,103,25,Clams,SpongeBob,Main,Gary,1
+3,103,25,Clams,SpongeBob,Main,Mr. Krabs,7
+3,103,25,Clams,SpongeBob,Main,Squidward,2
+3,103,25,Clams,Squidward,Main,Mr. Krabs,14
+3,103,25,Clams,Squidward,Main,SpongeBob,3
+3,104,26,Ugh!,Mr. Krabs,Main,SpongeBob,1
+3,104,26,Ugh!,Narrator,Framing,SpongeBob,5
+3,104,26,Ugh!,Patchy,Framing,SpongeBob,5
+3,104,26,Ugh!,Patchy,Framing,Squidward,1
+3,104,26,Ugh!,SpongeBob,Main,Mr. Krabs,1
+3,104,26,Ugh!,SpongeGar,Minor,Gary,2
+3,104,26,Ugh!,Squog,Minor,Gary,1
+3,105,27,The Great Snail Race,Announcer,Minor,Gary,1
+3,105,27,The Great Snail Race,Announcer,Minor,Larry,2
+3,105,27,The Great Snail Race,Mayor,Minor,Larry,1
+3,105,27,The Great Snail Race,Patrick,Main,SpongeBob,2
+3,105,27,The Great Snail Race,Patrick,Main,Squidward,6
+3,105,27,The Great Snail Race,Sandy,Main,SpongeBob,1
+3,105,27,The Great Snail Race,SpongeBob,Main,Gary,38
+3,105,27,The Great Snail Race,SpongeBob,Main,Patrick,4
+3,105,27,The Great Snail Race,SpongeBob,Main,Squidward,6
+3,105,27,The Great Snail Race,Squidward,Main,Gary,2
+3,105,27,The Great Snail Race,Squidward,Main,Patrick,2
+3,105,27,The Great Snail Race,Squidward,Main,SpongeBob,4
+3,106,28,Mid-Life Crustacean,Betsy Krabs,Minor,Mr. Krabs,1
+3,106,28,Mid-Life Crustacean,Kids,Group,Mr. Krabs,3
+3,106,28,Mid-Life Crustacean,Mama Krabs,Minor,Mr. Krabs,1
+3,106,28,Mid-Life Crustacean,Mr. Krabs,Main,Patrick,1
+3,106,28,Mid-Life Crustacean,Mr. Krabs,Main,Pearl,1
+3,106,28,Mid-Life Crustacean,Mr. Krabs,Main,SpongeBob,3
+3,106,28,Mid-Life Crustacean,Patrick,Main,Mr. Krabs,1
+3,106,28,Mid-Life Crustacean,Patrick,Main,SpongeBob,4
+3,106,28,Mid-Life Crustacean,SpongeBob,Main,Mr. Krabs,19
+3,106,28,Mid-Life Crustacean,SpongeBob,Main,Patrick,4
+3,107,29,Born Again Krabs,Dr. Gill Gilliam,Minor,Mr. Krabs,1
+3,107,29,Born Again Krabs,Flying Dutchman,Recurring,Barnacle Boy,1
+3,107,29,Born Again Krabs,Flying Dutchman,Recurring,Mermaid Man,1
+3,107,29,Born Again Krabs,Flying Dutchman,Recurring,Mr. Krabs,8
+3,107,29,Born Again Krabs,Flying Dutchman,Recurring,SpongeBob,1
+3,107,29,Born Again Krabs,Kid,Minor,Mr. Krabs,1
+3,107,29,Born Again Krabs,Mr. Krabs,Main,Flying Dutchman,2
+3,107,29,Born Again Krabs,Mr. Krabs,Main,SpongeBob,5
+3,107,29,Born Again Krabs,Mr. Krabs,Main,Squidward,6
+3,107,29,Born Again Krabs,SpongeBob,Main,Mr. Krabs,11
+3,107,29,Born Again Krabs,SpongeBob,Main,Squidward,5
+3,107,29,Born Again Krabs,Squidward,Main,Mr. Krabs,6
+3,107,29,Born Again Krabs,Squidward,Main,SpongeBob,4
+3,108,30,I Had an Accident,Fish,Minor,SpongeBob,1
+3,108,30,I Had an Accident,Football player,Minor,SpongeBob,1
+3,108,30,I Had an Accident,Patrick,Main,Sandy,1
+3,108,30,I Had an Accident,Patrick,Main,SpongeBob,2
+3,108,30,I Had an Accident,Patrick,Main,Squidward,1
+3,108,30,I Had an Accident,Patrick #2,Minor,Sandy,1
+3,108,30,I Had an Accident,Sandy,Main,Patrick,5
+3,108,30,I Had an Accident,Sandy,Main,SpongeBob,15
+3,108,30,I Had an Accident,SpongeBob,Main,Gary,1
+3,108,30,I Had an Accident,SpongeBob,Main,Patrick,6
+3,108,30,I Had an Accident,SpongeBob,Main,Sandy,4
+3,108,30,I Had an Accident,SpongeBob,Main,Squidward,1
+3,109,31,Krabby Land,Monroe,Minor,SpongeBob,1
+3,109,31,Krabby Land,Mr. Krabs,Main,SpongeBob,6
+3,109,31,Krabby Land,SpongeBob,Main,Mr. Krabs,7
+3,109,31,Krabby Land,SpongeBob,Main,Squidward,1
+3,109,31,Krabby Land,Squidward,Main,SpongeBob,1
+3,110,32,The Camping Episode,Patrick,Main,SpongeBob,5
+3,110,32,The Camping Episode,Patrick,Main,Squidward,1
+3,110,32,The Camping Episode,SpongeBob,Main,Patrick,6
+3,110,32,The Camping Episode,SpongeBob,Main,Squidward,9
+3,110,32,The Camping Episode,Squidward,Main,Patrick,1
+3,110,32,The Camping Episode,Squidward,Main,SpongeBob,3
+3,111,33,Missing Identity,Fish,Minor,Patrick,1
+3,111,33,Missing Identity,Patrick,Main,Mr. Krabs,1
+3,111,33,Missing Identity,Patrick,Main,SpongeBob,4
+3,111,33,Missing Identity,SpongeBob,Main,Gary,12
+3,111,33,Missing Identity,SpongeBob,Main,Mr. Krabs,1
+3,111,33,Missing Identity,SpongeBob,Main,Patrick,19
+3,111,33,Missing Identity,SpongeBob,Main,Squidward,4
+3,111,33,Missing Identity,Squidward,Main,SpongeBob,4
+3,112,34,Plankton's Army,Clem,Minor,Plankton,2
+3,112,34,Plankton's Army,Karen,Main,Plankton,5
+3,112,34,Plankton's Army,Mr. Krabs,Main,Plankton,10
+3,112,34,Plankton's Army,Mr. Krabs,Main,SpongeBob,1
+3,112,34,Plankton's Army,Mr. Krabs,Main,Squidward,1
+3,112,34,Plankton's Army,Plankton,Main,Karen,1
+3,112,34,Plankton's Army,Plankton,Main,Mr. Krabs,5
+3,112,34,Plankton's Army,Squidward,Main,Mr. Krabs,1
+3,113,35,The Sponge Who Could Fly,Cap Fish,Minor,SpongeBob,1
+3,113,35,The Sponge Who Could Fly,Fred,Minor,SpongeBob,1
+3,113,35,The Sponge Who Could Fly,French Narrator,Framing,SpongeBob,6
+3,113,35,The Sponge Who Could Fly,Monroe,Minor,SpongeBob,1
+3,113,35,The Sponge Who Could Fly,Mr. Krabs,Main,SpongeBob,3
+3,113,35,The Sponge Who Could Fly,Patchy,Framing,SpongeBob,7
+3,113,35,The Sponge Who Could Fly,Patrick,Main,SpongeBob,4
+3,113,35,The Sponge Who Could Fly,SpongeBob,Main,Gary,3
+3,113,35,The Sponge Who Could Fly,SpongeBob,Main,Mr. Krabs,5
+3,113,35,The Sponge Who Could Fly,SpongeBob,Main,Patrick,15
+3,113,35,The Sponge Who Could Fly,SpongeBob,Main,Plankton,1
+3,114,36,SpongeBob Meets the Strangler,All,Group,SpongeBob,1
+3,114,36,SpongeBob Meets the Strangler,Mr. Krabs,Main,SpongeBob,1
+3,114,36,SpongeBob Meets the Strangler,Officer Nancy,Minor,SpongeBob,2
+3,114,36,SpongeBob Meets the Strangler,SpongeBob,Main,Larry,1
+3,114,36,SpongeBob Meets the Strangler,SpongeBob,Main,Mr. Krabs,3
+3,114,36,SpongeBob Meets the Strangler,SpongeBob,Main,Mrs. Puff,1
+3,114,36,SpongeBob Meets the Strangler,SpongeBob,Main,Patrick,2
+3,114,36,SpongeBob Meets the Strangler,SpongeBob,Main,Pearl,1
+3,114,36,SpongeBob Meets the Strangler,SpongeBob,Main,Plankton,1
+3,114,36,SpongeBob Meets the Strangler,SpongeBob,Main,Sandy,1
+3,114,36,SpongeBob Meets the Strangler,SpongeBob,Main,Squidward,6
+3,114,36,SpongeBob Meets the Strangler,Squidward,Main,SpongeBob,1
+3,115,37,Pranks a Lot,Frank,Minor,Patrick,1
+3,115,37,Pranks a Lot,Frank,Minor,SpongeBob,1
+3,115,37,Pranks a Lot,Mr. Krabs,Main,Patrick,1
+3,115,37,Pranks a Lot,Mr. Krabs,Main,SpongeBob,1
+3,115,37,Pranks a Lot,Patrick,Main,Mr. Krabs,2
+3,115,37,Pranks a Lot,Patrick,Main,SpongeBob,6
+3,115,37,Pranks a Lot,Sandy,Main,Patrick,1
+3,115,37,Pranks a Lot,SpongeBob,Main,Mr. Krabs,9
+3,115,37,Pranks a Lot,SpongeBob,Main,Patrick,17

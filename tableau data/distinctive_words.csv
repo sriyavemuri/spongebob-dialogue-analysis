@@ -1,0 +1,259 @@
+season,speaker,speaker_type,rank,word,count,per_1000_words,others_per_1000_words,times_more_often,score
+1,SpongeBob,Main,1,mustard,7,1.45,0.13,11.0,21.44
+1,SpongeBob,Main,2,ready,79,16.42,4.09,4.0,17.52
+1,SpongeBob,Main,3,bed,9,1.87,0.26,7.1,15.56
+1,SpongeBob,Main,4,pickles,16,3.33,0.66,5.0,13.96
+1,SpongeBob,Main,5,aye,16,3.33,0.66,5.0,13.96
+1,SpongeBob,Main,6,pal,8,1.66,0.26,6.3,13.09
+1,SpongeBob,Main,7,sir,27,5.61,1.45,3.9,12.73
+1,SpongeBob,Main,8,great,27,5.61,2.25,2.5,8.24
+1,SpongeBob,Main,9,pants,15,3.12,1.06,3.0,7.99
+1,SpongeBob,Main,10,sorry,31,6.44,2.77,2.3,7.98
+1,Patrick,Main,1,carnival,9,7.22,0.45,16.1,35.32
+1,Patrick,Main,2,quarter,7,5.61,0.54,10.4,20.27
+1,Patrick,Main,3,buddy,7,5.61,0.63,8.9,17.38
+1,Patrick,Main,4,happy,13,10.43,2.07,5.0,12.95
+1,Patrick,Main,5,pretty,8,6.42,1.17,5.5,11.43
+1,Patrick,Main,6,mine,10,8.02,1.8,4.5,10.28
+1,Patrick,Main,7,please,13,10.43,3.59,2.9,7.44
+1,Patrick,Main,8,behind,5,4.01,0.9,4.5,7.19
+1,Patrick,Main,9,bad,5,4.01,0.9,4.5,7.19
+1,Patrick,Main,10,thought,7,5.61,1.62,3.5,6.76
+1,Squidward,Main,1,alone,11,6.49,0.37,17.4,41.61
+1,Squidward,Main,2,bye,15,8.85,1.12,7.9,21.36
+1,Squidward,Main,3,piece,8,4.72,0.56,8.4,17.49
+1,Squidward,Main,4,bubbles,7,4.13,0.56,7.4,14.32
+1,Squidward,Main,5,eat,13,7.67,1.5,5.1,13.15
+1,Squidward,Main,6,leaving,8,4.72,0.84,5.6,11.66
+1,Squidward,Main,7,stupid,8,4.72,0.94,5.0,10.5
+1,Squidward,Main,8,supposed,5,2.95,0.47,6.3,10.15
+1,Squidward,Main,9,give,19,11.22,3.65,3.1,9.05
+1,Squidward,Main,10,thank,10,5.9,1.59,3.7,8.55
+1,Mr. Krabs,Main,1,lad,19,16.06,0.36,45.0,132.4
+1,Mr. Krabs,Main,2,money,18,15.22,0.45,34.1,98.5
+1,Mr. Krabs,Main,3,smell,7,5.92,0.18,33.1,64.47
+1,Mr. Krabs,Main,4,fired,6,5.07,0.27,18.9,33.92
+1,Mr. Krabs,Main,5,hip,12,10.14,0.89,11.4,28.23
+1,Mr. Krabs,Main,6,arrgh,12,10.14,1.16,8.7,21.71
+1,Mr. Krabs,Main,7,ye,5,4.23,0.36,11.8,19.04
+1,Mr. Krabs,Main,8,pirate,8,6.76,0.89,7.6,15.75
+1,Mr. Krabs,Main,9,boys,5,4.23,0.45,9.5,15.24
+1,Mr. Krabs,Main,10,ya,14,11.83,2.77,4.3,11.28
+1,Sandy,Main,1,y'all,10,14.97,0.6,25.1,57.68
+1,Sandy,Main,2,yah,15,22.46,1.2,18.8,50.88
+1,Sandy,Main,3,ain't,6,8.98,0.34,26.3,47.13
+1,Sandy,Main,4,howdy,5,7.49,0.43,17.5,28.22
+1,Sandy,Main,5,texas,9,13.47,1.45,9.3,20.4
+1,Sandy,Main,6,air,8,11.98,1.28,9.4,19.45
+1,Sandy,Main,7,hi,13,19.46,3.67,5.3,13.6
+1,Sandy,Main,8,karate,5,7.49,1.2,6.3,10.08
+1,Sandy,Main,9,home,8,11.98,5.72,2.1,4.35
+1,Sandy,Main,10,ya,5,7.49,3.41,2.2,3.53
+1,Plankton,Main,1,win,6,12.9,1.09,11.8,21.19
+1,Plankton,Main,2,krabby,11,23.66,3.86,6.1,14.7
+1,Plankton,Main,3,patty,11,23.66,4.2,5.6,13.52
+1,Plankton,Main,4,friend,5,10.75,3.1,3.5,5.57
+2,SpongeBob,Main,1,snail,9,1.51,0.11,14.1,30.94
+2,SpongeBob,Main,2,proud,10,1.68,0.21,7.8,18.01
+2,SpongeBob,Main,3,super,6,1.01,0.11,9.4,16.82
+2,SpongeBob,Main,4,san,6,1.01,0.11,9.4,16.82
+2,SpongeBob,Main,5,finished,14,2.35,0.43,5.5,14.45
+2,SpongeBob,Main,6,hi,49,8.23,2.58,3.2,12.43
+2,SpongeBob,Main,7,wow,22,3.7,0.97,3.8,11.82
+2,SpongeBob,Main,8,gee,13,2.18,0.54,4.1,10.43
+2,SpongeBob,Main,9,essay,13,2.18,0.54,4.1,10.43
+2,SpongeBob,Main,10,friend,23,3.86,1.18,3.3,10.26
+2,Patrick,Main,1,push,5,3.18,0.15,21.8,35.07
+2,Patrick,Main,2,inside,9,5.73,0.51,11.2,24.62
+2,Patrick,Main,3,ugly,13,8.27,1.61,5.2,13.21
+2,Patrick,Main,4,gosh,5,3.18,0.51,6.2,10.02
+2,Patrick,Main,5,yellow,5,3.18,0.66,4.8,7.79
+2,Patrick,Main,6,baby,7,4.46,1.17,3.8,7.42
+2,Patrick,Main,7,looking,5,3.18,0.73,4.4,7.01
+2,Patrick,Main,8,dirty,6,3.82,1.02,3.7,6.69
+2,Patrick,Main,9,maybe,9,5.73,2.34,2.5,5.39
+2,Patrick,Main,10,touch,5,3.18,1.02,3.1,5.01
+2,Squidward,Main,1,sweet,11,5.79,0.37,15.5,37.13
+2,Squidward,Main,2,clarinet,5,2.63,0.15,17.6,28.32
+2,Squidward,Main,3,talent,6,3.16,0.37,8.4,15.13
+2,Squidward,Main,4,four,7,3.69,0.6,6.2,11.98
+2,Squidward,Main,5,hair,6,3.16,0.52,6.0,10.81
+2,Squidward,Main,6,pay,8,4.21,0.9,4.7,9.76
+2,Squidward,Main,7,register,5,2.63,0.52,5.0,8.09
+2,Squidward,Main,8,act,5,2.63,0.52,5.0,8.09
+2,Squidward,Main,9,town,6,3.16,0.75,4.2,7.57
+2,Squidward,Main,10,place,8,4.21,1.2,3.5,7.32
+2,Mr. Krabs,Main,1,lad,17,11.68,0.14,80.6,228.4
+2,Mr. Krabs,Main,2,money,42,28.85,1.59,18.1,67.68
+2,Mr. Krabs,Main,3,spend,7,4.81,0.29,16.6,32.3
+2,Mr. Krabs,Main,4,paying,5,3.43,0.22,15.8,25.44
+2,Mr. Krabs,Main,5,buy,10,6.87,0.65,10.5,24.26
+2,Mr. Krabs,Main,6,customer,5,3.43,0.29,11.9,19.08
+2,Mr. Krabs,Main,7,boys,8,5.49,0.65,8.4,17.53
+2,Mr. Krabs,Main,8,hip,7,4.81,0.65,7.4,14.35
+2,Mr. Krabs,Main,9,customers,6,4.12,0.72,5.7,10.2
+2,Mr. Krabs,Main,10,ain't,9,6.18,1.52,4.1,8.93
+2,Sandy,Main,1,critter,9,10.64,0.07,153.4,337.04
+2,Sandy,Main,2,yee,5,5.91,0.07,85.2,137.15
+2,Sandy,Main,3,haw,5,5.91,0.07,85.2,137.15
+2,Sandy,Main,4,critters,5,5.91,0.07,85.2,137.15
+2,Sandy,Main,5,y'all,8,9.46,0.21,45.4,94.51
+2,Sandy,Main,6,ain't,14,16.55,1.11,14.9,39.36
+2,Sandy,Main,7,dumb,6,7.09,0.62,11.4,20.36
+2,Sandy,Main,8,nothing,8,9.46,1.53,6.2,12.89
+2,Sandy,Main,9,wrong,7,8.27,1.46,5.7,11.06
+2,Sandy,Main,10,sea,8,9.46,1.94,4.9,10.13
+2,Plankton,Main,1,bucket,5,15.02,0.47,32.0,51.55
+2,Plankton,Main,2,better,6,18.02,2.54,7.1,12.69
+2,Patchy,Framing,1,potty,22,72.37,0.13,541.4,1673.34
+3,Plankton,Main,1,formula,10,22.22,0.61,36.2,83.38
+3,Plankton,Main,2,secret,10,22.22,1.04,21.3,49.05
+3,Plankton,Main,3,mine,8,17.78,1.1,16.1,33.47
+3,Plankton,Main,4,stop,5,11.11,1.9,5.8,9.4
+3,Plankton,Main,5,krab,6,13.33,2.76,4.8,8.65
+3,Plankton,Main,6,krusty,6,13.33,2.88,4.6,8.28
+3,Plankton,Main,7,patty,8,17.78,5.77,3.1,6.41
+3,Plankton,Main,8,krabby,9,20.0,7.12,2.8,6.17
+3,Mr. Krabs,Main,1,ain't,13,5.1,0.28,18.1,46.43
+3,Mr. Krabs,Main,2,money,31,12.16,1.13,10.8,37.05
+3,Mr. Krabs,Main,3,boys,22,8.63,0.85,10.2,31.56
+3,Mr. Krabs,Main,4,crew,6,2.35,0.14,16.7,29.94
+3,Mr. Krabs,Main,5,blue,6,2.35,0.14,16.7,29.94
+3,Mr. Krabs,Main,6,lad,7,2.75,0.21,13.0,25.29
+3,Mr. Krabs,Main,7,music,5,1.96,0.14,13.9,22.41
+3,Mr. Krabs,Main,8,fresh,5,1.96,0.14,13.9,22.41
+3,Mr. Krabs,Main,9,dollar,26,10.2,1.69,6.0,19.66
+3,Mr. Krabs,Main,10,children,9,3.53,0.49,7.2,15.73
+3,SpongeBob,Main,1,words,7,1.25,0.09,13.9,27.04
+3,SpongeBob,Main,2,knew,24,4.28,0.81,5.3,16.83
+3,SpongeBob,Main,3,gosh,8,1.43,0.18,7.9,16.51
+3,SpongeBob,Main,4,accident,5,0.89,0.09,9.9,15.98
+3,SpongeBob,Main,5,plan,10,1.78,0.27,6.6,15.24
+3,SpongeBob,Main,6,guy,43,7.67,2.33,3.3,12.35
+3,SpongeBob,Main,7,friends,10,1.78,0.36,5.0,11.43
+3,SpongeBob,Main,8,feeling,13,2.32,0.54,4.3,11.03
+3,SpongeBob,Main,9,enjoy,8,1.43,0.27,5.3,11.01
+3,SpongeBob,Main,10,circle,6,1.07,0.18,6.0,10.67
+3,Squidward,Main,1,food,11,5.83,0.81,7.2,17.32
+3,Squidward,Main,2,happen,5,2.65,0.27,9.8,15.85
+3,Squidward,Main,3,eat,14,7.42,1.48,5.0,13.23
+3,Squidward,Main,4,mind,9,4.77,0.81,5.9,12.98
+3,Squidward,Main,5,saying,8,4.24,0.74,5.7,11.91
+3,Squidward,Main,6,believe,11,5.83,1.21,4.8,11.55
+3,Squidward,Main,7,fine,8,4.24,0.81,5.3,10.92
+3,Squidward,Main,8,stupid,9,4.77,1.08,4.4,9.74
+3,Squidward,Main,9,restaurant,7,3.71,0.81,4.6,8.94
+3,Squidward,Main,10,order,10,5.3,1.41,3.8,8.64
+3,Narrator,Framing,1,later,7,10.59,0.87,12.2,23.67
+3,Narrator,Framing,2,sounds,5,7.56,0.62,12.2,19.58
+3,Patrick,Main,1,cream,8,5.81,0.72,8.1,16.86
+3,Patrick,Main,2,giant,5,3.63,0.39,9.3,14.96
+3,Patrick,Main,3,buddy,8,5.81,0.85,6.9,14.27
+3,Patrick,Main,4,ever,18,13.06,2.93,4.5,12.89
+3,Patrick,Main,5,ice,10,7.26,1.43,5.1,11.67
+3,Patrick,Main,6,help,18,13.06,3.58,3.6,10.55
+3,Patrick,Main,7,said,13,9.43,2.34,4.0,10.33
+3,Patrick,Main,8,hi,12,8.71,2.21,3.9,9.78
+3,Patrick,Main,9,sorry,16,11.61,3.32,3.5,9.7
+3,Patrick,Main,10,looking,5,3.63,0.72,5.1,8.16
+3,Mrs. Puff,Main,1,student,6,17.19,0.12,140.9,252.53
+3,Mrs. Puff,Main,2,class,9,25.79,0.67,38.4,84.46
+3,Mrs. Puff,Main,3,believe,5,14.33,1.46,9.8,15.75
+3,Patchy,Framing,1,potty,14,40.35,0.06,661.6,1745.98
+3,Patchy,Framing,2,kids,7,20.17,1.04,19.5,37.86
+All,French Narrator,Framing,1,later,8,25.0,0.91,27.5,57.28
+All,French Narrator,Framing,2,sea,6,18.75,1.97,9.5,17.02
+All,French Narrator,Framing,3,bikini,6,18.75,2.04,9.2,16.45
+All,French Narrator,Framing,4,bottom,6,18.75,2.31,8.1,14.52
+All,French Narrator,Framing,5,day,9,28.12,4.65,6.0,13.29
+All,French Narrator,Framing,6,krusty,5,15.62,3.7,4.2,6.8
+All,French Narrator,Framing,7,krab,5,15.62,3.83,4.1,6.56
+All,SpongeBob,Main,1,conversation,6,0.37,0.04,10.3,18.4
+All,SpongeBob,Main,2,essay,16,0.98,0.18,5.5,15.18
+All,SpongeBob,Main,3,ta,15,0.92,0.18,5.1,13.9
+All,SpongeBob,Main,4,smaller,5,0.31,0.04,8.6,13.77
+All,SpongeBob,Main,5,career,5,0.31,0.04,8.6,13.77
+All,SpongeBob,Main,6,ready,142,8.67,3.14,2.8,13.69
+All,SpongeBob,Main,7,sir,86,5.25,1.89,2.8,12.37
+All,SpongeBob,Main,8,wow,60,3.66,1.32,2.8,11.36
+All,SpongeBob,Main,9,shoe,9,0.55,0.11,5.1,11.28
+All,SpongeBob,Main,10,pencil,18,1.1,0.29,3.9,11.13
+All,Patrick,Main,1,quarter,8,1.91,0.25,7.7,15.94
+All,Patrick,Main,2,cream,14,3.34,0.6,5.6,14.75
+All,Patrick,Main,3,borrow,6,1.43,0.17,8.2,14.71
+All,Patrick,Main,4,birthday,11,2.62,0.47,5.5,13.3
+All,Patrick,Main,5,happy,18,4.29,1.04,4.1,11.87
+All,Patrick,Main,6,white,5,1.19,0.17,6.8,11.01
+All,Patrick,Main,7,looking,12,2.86,0.7,4.1,10.2
+All,Patrick,Main,8,yellow,8,1.91,0.4,4.8,9.96
+All,Patrick,Main,9,yup,5,1.19,0.2,6.0,9.64
+All,Patrick,Main,10,ice,15,3.57,1.04,3.4,9.27
+All,Squidward,Main,1,moron,5,0.91,0.03,35.5,57.15
+All,Squidward,Main,2,bother,6,1.1,0.1,10.7,19.09
+All,Squidward,Main,3,disgusting,5,0.91,0.08,11.8,19.05
+All,Squidward,Main,4,brains,5,0.91,0.08,11.8,19.05
+All,Squidward,Main,5,talent,10,1.83,0.28,6.5,14.87
+All,Squidward,Main,6,sneak,5,0.91,0.1,8.9,14.29
+All,Squidward,Main,7,stupid,23,4.2,0.95,4.4,13.84
+All,Squidward,Main,8,happen,9,1.64,0.28,5.8,12.77
+All,Squidward,Main,9,possibly,6,1.1,0.15,7.1,12.73
+All,Squidward,Main,10,garbage,7,1.28,0.21,6.2,12.09
+All,Mr. Krabs,Main,1,lad,43,8.29,0.18,46.4,174.59
+All,Mr. Krabs,Main,2,money,91,17.54,1.05,16.8,75.66
+All,Mr. Krabs,Main,3,boys,35,6.75,0.61,11.0,39.18
+All,Mr. Krabs,Main,4,dollar,29,5.59,0.74,7.6,25.45
+All,Mr. Krabs,Main,5,hip,20,3.86,0.46,8.4,25.15
+All,Mr. Krabs,Main,6,sailor,8,1.54,0.13,12.1,25.14
+All,Mr. Krabs,Main,7,ye,8,1.54,0.15,10.1,20.95
+All,Mr. Krabs,Main,8,office,8,1.54,0.15,10.1,20.95
+All,Mr. Krabs,Main,9,mommy,5,0.96,0.08,12.6,20.27
+All,Mr. Krabs,Main,10,customers,14,2.7,0.36,7.6,19.94
+All,Sandy,Main,1,critter,11,6.38,0.05,136.0,326.21
+All,Sandy,Main,2,haw,6,3.48,0.02,148.4,265.91
+All,Sandy,Main,3,critters,6,3.48,0.02,148.4,265.91
+All,Sandy,Main,4,y'all,19,11.01,0.21,52.2,153.75
+All,Sandy,Main,5,yee,6,3.48,0.05,74.2,132.95
+All,Sandy,Main,6,yah,22,12.75,0.47,27.2,84.1
+All,Sandy,Main,7,howdy,10,5.8,0.23,24.7,56.95
+All,Sandy,Main,8,texas,14,8.12,0.45,18.2,48.1
+All,Sandy,Main,9,ain't,21,12.17,0.8,15.3,46.51
+All,Sandy,Main,10,karate,7,4.06,0.4,10.2,19.82
+All,Narrator,Framing,1,patchy,6,7.28,0.37,19.8,35.53
+All,Narrator,Framing,2,later,10,12.14,0.87,13.9,32.04
+All,Narrator,Framing,3,krusty,12,14.56,3.58,4.1,10.11
+All,Narrator,Framing,4,bikini,8,9.71,2.02,4.8,10.0
+All,Narrator,Framing,5,krab,12,14.56,3.72,3.9,9.73
+All,Narrator,Framing,6,bottom,8,9.71,2.3,4.2,8.8
+All,Narrator,Framing,7,welcome,5,6.07,1.12,5.4,8.68
+All,Narrator,Framing,8,morning,5,6.07,1.35,4.5,7.21
+All,Narrator,Framing,9,today,5,6.07,1.88,3.2,5.19
+All,Plankton,Main,1,command,5,4.01,0.09,43.2,69.55
+All,Plankton,Main,2,bucket,9,7.21,0.28,25.9,56.97
+All,Plankton,Main,3,formula,16,12.82,0.79,16.3,45.11
+All,Plankton,Main,4,chum,7,5.61,0.32,17.3,33.64
+All,Plankton,Main,5,patty,27,21.63,4.26,5.1,16.72
+All,Plankton,Main,6,mine,11,8.81,1.27,6.9,16.58
+All,Plankton,Main,7,secret,14,11.22,1.85,6.0,15.97
+All,Plankton,Main,8,krabby,27,21.63,4.5,4.8,15.86
+All,Plankton,Main,9,win,7,5.61,0.79,7.1,13.85
+All,Plankton,Main,10,years,5,4.01,0.65,6.2,9.94
+All,Mrs. Puff,Main,1,student,7,8.93,0.07,129.8,252.55
+All,Mrs. Puff,Main,2,class,15,19.13,0.5,37.9,102.7
+All,Mrs. Puff,Main,3,boating,10,12.76,0.34,37.1,85.38
+All,Mrs. Puff,Main,4,school,12,15.31,0.62,24.7,61.43
+All,Mrs. Puff,Main,5,boat,9,11.48,0.69,16.7,36.66
+All,Mrs. Puff,Main,6,words,5,6.38,0.64,9.9,15.99
+All,Mrs. Puff,Main,7,new,9,11.48,2.16,5.3,11.7
+All,Mrs. Puff,Main,8,first,9,11.48,2.98,3.9,8.46
+All,Mrs. Puff,Main,9,believe,5,6.38,1.24,5.2,8.29
+All,Mrs. Puff,Main,10,another,5,6.38,1.67,3.8,6.13
+All,Mermaid Man,Recurring,1,evil,14,33.73,0.77,43.6,115.15
+All,Mermaid Man,Recurring,2,away,10,24.1,2.41,10.0,23.02
+All,Pearl,Main,1,daddy,13,36.93,0.11,325.3,834.37
+All,Pearl,Main,2,dad,8,22.73,0.16,143.0,297.33
+All,Pearl,Main,3,new,8,22.73,2.16,10.5,21.91
+All,Flying Dutchman,Recurring,1,stop,5,11.88,2.55,4.7,7.5
+All,Patchy,Framing,1,potty,36,55.3,0.07,806.3,2889.34
+All,Patchy,Framing,2,kids,9,13.82,0.55,25.2,55.36
+All,Patchy,Framing,3,patchy,6,9.22,0.37,25.2,45.15
+All,Patchy,Framing,4,old,5,7.68,2.86,2.7,4.33

@@ -1,0 +1,9 @@
+# Dialogue text belongs to Nickelodeon/Paramount. Rebuild it with ./run_pipeline.sh
+unclean_spongebob_dialogue.csv
+cleaned_spongebob_dialogue.csv
+debug.csv
+
+# Python and system files
+__pycache__/
+*.pyc
+.DS_Store

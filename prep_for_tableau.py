@@ -5,12 +5,11 @@ Input : cleaned_spongebob_dialogue.csv, list_of_episodes.csv
 Output: "tableau data/" folder (created if missing) with
     lines.csv              one row per line of dialogue: word_count, episode order,
                            speaker_type (no dialogue text, see below)
-    words.csv              word counts per season / episode / speaker (stopwords removed)
     mentions.csv           how often each speaker names each character (self-mentions excluded)
     distinctive_words.csv  each character's most distinctive words, per season and overall
 
-lines.csv, words.csv and mentions.csv relate on season + episode + speaker.
-distinctive_words.csv is already summarized, so load it as its own data source.
+lines.csv and mentions.csv relate on season + episode + speaker for the dashboard.
+distinctive_words.csv feeds the distinctive-words table in the README.
 
 No dialogue text goes into "tableau data/". Tableau Public hosts every file you
 publish, so the dashboard only uses counts. The full text stays in
@@ -116,8 +115,8 @@ STOPWORDS |= {"good", "look", "think", "wait", "back", "want", "take", "say", "n
 # Singing and sound effects, which aren't vocabulary (Sandy's "yee haw" stays in)
 STOPWORDS |= {"la", "da", "doo", "dee", "dum", "na", "rawr", "shh", "woo", "whoo", "wee",
               "ow", "ouch", "aw", "aww", "ooh", "ugh", "boo", "ay", "haha", "hahaha", "heh", "hee"}
-# Character names are already counted in mentions.csv; leaving them out of
-# words.csv lets each character's actual vocabulary show (e.g. Mr. Krabs -> "money").
+# Character names are already counted in mentions.csv; leaving them out of the
+# word counts lets each character's actual vocabulary show (e.g. Mr. Krabs -> "money").
 NAME_WORDS = {w.lower() for aliases in NICKNAMES.values() for a in aliases for w in re.findall(r"[A-Za-z]+", a)}
 
 WORD_RE = re.compile(r"[a-z]+(?:'[a-z]+)*")
@@ -226,7 +225,6 @@ def main() -> None:
         dialogue = list(csv.DictReader(f))
 
     lines_out = []
-    word_counts = Counter()
     mention_counts = Counter()
     words_by_season = defaultdict(lambda: defaultdict(Counter))   # season -> speaker -> words
     word_episodes = defaultdict(lambda: defaultdict(set))         # season -> (speaker, word) -> episodes
@@ -252,7 +250,6 @@ def main() -> None:
         })
 
         for w in words_in(r["line"]):
-            word_counts[key + (w,)] += 1
             words_by_season[season][speaker][w] += 1
             word_episodes[season][(speaker, w)].add(episode)
 
@@ -277,8 +274,6 @@ def main() -> None:
 
     print(f"Writing to '{OUT_DIR}/':")
     write_csv("lines.csv", base + ["line_index", "word_count"], lines_out)
-    write_csv("words.csv", base + ["word", "count"],
-              [dict(zip(base + ["word", "count"], k + (v,))) for k, v in sorted(word_counts.items())])
     write_csv("mentions.csv", base + ["mentioned_character", "mention_count"],
               [dict(zip(base + ["mentioned_character", "mention_count"], k + (v,)))
                for k, v in sorted(mention_counts.items())])
